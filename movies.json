@@ -149,23 +149,28 @@
   {
     "id": 1794998790729,
     "title": "Heartland (2026)",
-    "category": "Hollywood",
-    "rating": "",
-    "image": "",
+    "category": "Hollywood, Thriller, Mystery",
+    "rating": "6.2",
+    "sortOrder": null,
+    "pinned": false,
+    "trending": true,
+    "image": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
     "ad1": "",
     "ad2": "",
-    "links": [],
-    "badge": "1080p",
-    "pinned": false,
-    "trending": false,
-    "sortOrder": null,
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Heartland.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "HD"
+      }
+    ],
+    "badge": "WEB-DL",
     "episodes": "",
-    "cast": "",
-    "trailer": "",
-    "watchUrl": "",
-    "language": "",
-    "releaseDate": "",
-    "genre": ""
+    "cast": "Jessica Chastain, Carter Faith, Ross Lynch, John Hawkes, Garrett Hedlund, Norbert Leo Butz",
+    "trailer": "https://www.youtube.com/watch?v=ziIz59enN1c",
+    "watchUrl": "https://content.elaach.com/Movies/Hollywood/2026/Heartland.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+    "language": "English",
+    "releaseDate": "2026-11-13",
+    "genre": "Thriller, Mystery"
   },
   {
     "id": 1794998790728,
