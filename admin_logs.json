@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796026184420,
+    "time": "30/11/2026, 14:09:44",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Mother's Pride (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796026150932,
     "time": "30/11/2026, 14:09:10",
     "admin": "Main Admin",
