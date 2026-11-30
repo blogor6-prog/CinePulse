@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796026017713,
+    "title": "Go to Sleep (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "4.8",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/kVLcMvkdCUUbDmp1dPQ36ewkGUY.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Go.To.Sleep..2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Chris Vander Kaay, Kathleen Killian Fernandez, Dan Scully, Evan San Martin",
+    "trailer": "https://www.youtube.com/watch?v=Go_QmKoDKS4",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-30",
+    "genre": "Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/k8dzhP6FpDgMcDzTtaMAXyq0VLV.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025986197,
     "title": "Miss You, Love You (2026)",
     "category": "Hollywood, Drama",
