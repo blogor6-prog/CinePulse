@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796024653941,
+    "time": "30/11/2026, 13:44:13",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Model Citizen (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796024620015,
     "time": "30/11/2026, 13:43:40",
     "admin": "Main Admin",
