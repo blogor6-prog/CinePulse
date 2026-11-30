@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796023424945,
+    "title": "Allen (2026)",
+    "category": "Hollywood, Science Fiction, Adventure, Comedy",
+    "rating": "6.3",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/alhhrpj1PSAn5bfz4Os1k7Bweoj.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Allen.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "HD"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "T.J. Power, Charlotte Nicdao, Josh Helman, Emily Barclay, Benedict Hardie, Elijah Tamati",
+    "trailer": "https://www.youtube.com/watch?v=P8G5Y25W3eA",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-11-12",
+    "genre": "Science Fiction, Adventure, Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/51fGmBW7WjyJouP9TjIcxRpCUNk.jpg",
+      "https://image.tmdb.org/t/p/w500/1hQEhz0uMKsEZXWUe7IB1qZoLRs.jpg",
+      "https://image.tmdb.org/t/p/w500/lx28W2g0lWtOYSKWHV58ydj7G6V.jpg",
+      "https://image.tmdb.org/t/p/w500/eowzuJXdoR7byFtvOj9krY90vgc.jpg",
+      "https://image.tmdb.org/t/p/w500/zZxtUAwWTa9gvkIK79hkh1zl9WH.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1794999170476,
     "title": "Avengers: Endgame (2019)",
     "category": "Hollywood, Adventure, Science Fiction, Action",
