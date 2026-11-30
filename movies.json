@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796026847017,
+    "title": "Madfabulous (2026)",
+    "category": "Hollywood, History, Comedy, Drama",
+    "rating": "6.6",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/6NRs224nLjg53aSuoRJK20t9zXC.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Madfabulous.2026.1080p.BluRay.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Callum Scott Howells, Ruby Stokes, Rupert Everett, Paul Rhys, Louis Hynes, Louise Brealey",
+    "trailer": "https://www.youtube.com/watch?v=xuggTtSpnyI",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-05",
+    "genre": "History, Comedy, Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/2SxWu0AIPanaaoludQOioLvcxOR.jpg",
+      "https://image.tmdb.org/t/p/w500/b0uLRozrb6dtXYTT0cNRSNscGOe.jpg",
+      "https://image.tmdb.org/t/p/w500/8iNuMjlrmWtDl2H6q0VZU1yT7zb.jpg",
+      "https://image.tmdb.org/t/p/w500/kUnva9TtPrenl0IGxmOtd4iGiBf.jpg",
+      "https://image.tmdb.org/t/p/w500/fKQIyY8EwYaqJkudS9DgsPUGU5w.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796026807462,
     "title": "Affection (2026)",
     "category": "Hollywood, Horror, Science Fiction",
