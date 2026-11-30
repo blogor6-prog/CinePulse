@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025631141,
+    "time": "30/11/2026, 14:00:31",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "I Didn't Do It (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025592032,
     "time": "30/11/2026, 13:59:52",
     "admin": "Main Admin",
