@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796040397097,
+    "title": "Power Ballad (2026)",
+    "category": "Hollywood, Comedy, Music, Drama",
+    "rating": "7.1",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/sGgX2K0SJqw90Ju8TONdhDVwlzT.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Power.Ballad.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Paul Rudd, Nick Jonas, Peter McDonald, Marcella Plunkett, Havana Rose Liu, Jack Reynor",
+    "trailer": "https://www.youtube.com/watch?v=-faiHUsbP_U",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-18",
+    "genre": "Comedy, Music, Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/euUEDjof7fVX2t3nYFvLLN9ADK2.jpg",
+      "https://image.tmdb.org/t/p/w500/niiS7vFDW4DQHDuszUzxcnTV70r.jpg",
+      "https://image.tmdb.org/t/p/w500/Aa24UFgdGFHWhSq4YjtIhdmblpb.jpg",
+      "https://image.tmdb.org/t/p/w500/u1c2DAXhpyAwFK8zljcMc4FFEc3.jpg",
+      "https://image.tmdb.org/t/p/w500/8Uv04DtzA2ymnRYGASoCeI9nfHs.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040364630,
     "title": "Backwoods Blood Feud (2026)",
     "category": "Hollywood, Horror",
