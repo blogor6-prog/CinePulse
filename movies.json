@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796040827023,
+    "title": "Minions & Monsters (2026)",
+    "category": "Hollywood, Adventure, Animation, Comedy, Family, Fantasy",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/4LwvU9SZc8QQzW1X1FAPhNbXnEU.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Minions.Monsters.2026.CAM-Rip-OnlyFlix.1080p.English.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Pierre Coffin, Trey Parker, Christoph Waltz, Allison Janney, Jesse Eisenberg, Jeff Bridges",
+    "trailer": "https://www.youtube.com/watch?v=V-O-uBaHk3c",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Spanish",
+    "releaseDate": "2026-06-24",
+    "genre": "Adventure, Animation, Comedy, Family, Fantasy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/kkcwhgSFd81QDlXo8ytrpHPQjhy.jpg",
+      "https://image.tmdb.org/t/p/w500/xMoXsOgF0hBP7iVj7ZPIrFtTeL3.jpg",
+      "https://image.tmdb.org/t/p/w500/2lHxj082xknb8kt4gOcmn1yPjkk.jpg",
+      "https://image.tmdb.org/t/p/w500/zGdTDFR9oMx2v0p8boXOzhQqzGs.jpg",
+      "https://image.tmdb.org/t/p/w500/1wpuKJr9c1ih2lvQXLxe28YtQsT.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040776701,
     "title": "Summerween (2026)",
     "category": "Hollywood, Horror, Thriller",
