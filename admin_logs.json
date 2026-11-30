@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796024999743,
+    "time": "30/11/2026, 13:49:59",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Minnie's Midnight Massacre (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796024936769,
     "time": "30/11/2026, 13:48:56",
     "admin": "Main Admin",
