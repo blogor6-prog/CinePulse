@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025532741,
+    "time": "30/11/2026, 13:58:52",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Ladies First (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025496902,
     "time": "30/11/2026, 13:58:16",
     "admin": "Main Admin",
