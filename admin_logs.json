@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796026641227,
+    "time": "30/11/2026, 14:17:21",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Obsession (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796026467502,
     "time": "30/11/2026, 14:14:27",
     "admin": "Main Admin",
