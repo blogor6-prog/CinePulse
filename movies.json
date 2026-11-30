@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796041779676,
+    "title": "Thingy (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "5.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/5x6m28kFZiRm9glqL6tTUkqqhBg.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Thingy.2026.1080p.AMZN.WEB-DL.DD%2B2.0.H.264-BobDobbs.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Dora Hewitt, Jack Ryan Beckner, Zach Schnitzer, Taraneh Azar, Trevor Dawkins, Chelsea Matkins",
+    "trailer": "https://www.youtube.com/watch?v=Xr01npMBbnw",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-21",
+    "genre": "Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/u9yHyHL171xuANGttGcj1BkZAIb.jpg",
+      "https://image.tmdb.org/t/p/w500/wteA9dF48jGKxm7dWZN3dfNONVg.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041748938,
     "title": "Evil Dead Burn (2026)",
     "category": "Hollywood, Horror",
