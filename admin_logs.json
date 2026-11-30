@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041916218,
+    "time": "30/11/2026, 18:31:56",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Sex and the Friend Group (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041878196,
     "time": "30/11/2026, 18:31:18",
     "admin": "Main Admin",
