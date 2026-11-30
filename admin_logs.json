@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796027563743,
+    "time": "30/11/2026, 14:32:43",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Wrong One (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796027531182,
     "time": "30/11/2026, 14:32:11",
     "admin": "Main Admin",
