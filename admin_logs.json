@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025666579,
+    "time": "30/11/2026, 14:01:06",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Man Across The Street (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025631141,
     "time": "30/11/2026, 14:00:31",
     "admin": "Main Admin",
