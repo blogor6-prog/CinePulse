@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796026467502,
+    "time": "30/11/2026, 14:14:27",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Scary Movie (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796026255072,
     "time": "30/11/2026, 14:10:55",
     "admin": "Main Admin",
