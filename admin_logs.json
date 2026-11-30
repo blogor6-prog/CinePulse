@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041398163,
+    "time": "30/11/2026, 18:23:18",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Gates (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041366682,
     "time": "30/11/2026, 18:22:46",
     "admin": "Main Admin",
