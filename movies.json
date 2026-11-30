@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796042629186,
+    "title": "Splash City (2026)",
+    "category": "Hollywood, Crime, Thriller",
+    "rating": "7.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/pOdwaXV1w3vvTn1s7FTvqBQIDp.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Splash.City.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "T.J. Atoms, Reed Shannon, Christopher Ammanuel, Zach Sowers, Destiny Hernandez, Vivian Lamolli",
+    "trailer": "https://www.youtube.com/watch?v=Vrze2vx3avI",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-20",
+    "genre": "Crime, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/jOjOXwD8boH6ZRe6JzoVSrlAnEz.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796042572542,
     "title": "The Hunted (2026)",
     "category": "Hollywood, Thriller",
