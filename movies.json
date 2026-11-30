@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796041875555,
+    "title": "The Odyssey (2026)",
+    "category": "Hollywood, Adventure, Action, Fantasy",
+    "rating": "8.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/5rhTDKUhPYvpdQIijFIs5VoWsON.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Odyssey.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Matt Damon, Tom Holland, Anne Hathaway, Robert Pattinson, Himesh Patel, Charlize Theron",
+    "trailer": "https://www.youtube.com/watch?v=AyIZ9tiiN8I",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-15",
+    "genre": "Adventure, Action, Fantasy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "https://image.tmdb.org/t/p/w500/dZI4Ek4qc2Fib2G1zFkGhKKuc6j.jpg",
+      "https://image.tmdb.org/t/p/w500/y2ZTaASXaHwqmq7hKQWyFfsufC5.jpg",
+      "https://image.tmdb.org/t/p/w500/tJCiDpFbxhNq3EiWOtglcRvaawj.jpg",
+      "https://image.tmdb.org/t/p/w500/iDiTY1wA35YWzTmXLTtqaxtN6tc.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041841822,
     "title": "Heartstopper Forever (2026)",
     "category": "Hollywood, Romance, Drama",
