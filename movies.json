@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796043580696,
+    "title": "Robotica (2026)",
+    "category": "Hollywood, Horror, Science Fiction",
+    "rating": "4.6",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/fZD9b4RRmFWwYVn6MCcrHebTDDc.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Robotica.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Lilly Bell, Ian Kramer, Jordan Allen Bell, Matthan Harris, Steve Crawford, Michael Silberblatt",
+    "trailer": "https://www.youtube.com/watch?v=_n9T5dpQsAU",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-01",
+    "genre": "Horror, Science Fiction",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/5NS3BQpT7TeQvHkrlSVVr0eZDhr.jpg",
+      "https://image.tmdb.org/t/p/w500/rE4cruytSrBRzlJsWE7X5EjT6e0.jpg",
+      "https://image.tmdb.org/t/p/w500/g6yVfiCdVITgpMRY1R9VHRxR4uu.jpg",
+      "https://image.tmdb.org/t/p/w500/79EC7VCsqdc2XNYCIfUuJCpJI6F.jpg",
+      "https://image.tmdb.org/t/p/w500/8vdZDmtSjt5y0XuomsdHuXmG9NN.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796043554610,
     "title": "Hansel & Gretel's Halloween (2026)",
     "category": "Hollywood, Horror, Fantasy",
