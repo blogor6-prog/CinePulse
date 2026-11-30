@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796044175818,
+    "title": "Rage of Stars (2026)",
+    "category": "Hollywood, Action, Science Fiction, Thriller",
+    "rating": "6.3",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/oLld47ZT1I3iecM3OWhIphohQUJ.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Rage.Of.Stars.2026.NORDIC.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Andrea Tivadar, Jord Knotter, Jack McEvoy, Elijah Rowen, Małgorzata Klara, Otar Saralidze",
+    "trailer": "https://www.youtube.com/watch?v=F5bYhuO2Rkg",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-06",
+    "genre": "Action, Science Fiction, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/z7lZgL5tzefTfhyRtouThFhsuUS.jpg",
+      "https://image.tmdb.org/t/p/w500/ntsanGObt78CKPhg3ghbYl07k1w.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796044144472,
     "title": "Teenage Sex and Death at Camp Miasma (2026)",
     "category": "Hollywood, Comedy, Horror, Romance",
