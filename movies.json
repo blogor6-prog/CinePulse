@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796040518997,
+    "title": "Little Brother (2026)",
+    "category": "Hollywood, Comedy",
+    "rating": "6.3",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/hIJpXb7Xaje2mebN9ylsS7blQzP.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Little.Brother.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "John Cena, Eric André, Michelle Monaghan, Christopher Meloni, Sherry Cola, Ego Nwodim",
+    "trailer": "https://www.youtube.com/watch?v=bWtrFcerKE0",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-18",
+    "genre": "Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/bdwv8Hsu4Bnz8aRbH5MQ9clQ0DG.jpg",
+      "https://image.tmdb.org/t/p/w500/qMH7k09jDnIFMKCHqfidIdbP5MF.jpg",
+      "https://image.tmdb.org/t/p/w500/sbQ3laeMPGNcKoeNguC2f7rSxWT.jpg",
+      "https://image.tmdb.org/t/p/w500/dE693c7kScUs7mcrrq8eGFruXEx.jpg",
+      "https://image.tmdb.org/t/p/w500/cEQGM93VAsUXahJ6ZRiBjVLsoNC.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040485495,
     "title": "Horrorcane (2026)",
     "category": "Hollywood, Horror",
