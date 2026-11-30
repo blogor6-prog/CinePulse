@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796027872993,
+    "title": "A Sense of Dread (2026)",
+    "category": "Hollywood, Mystery, Thriller, Science Fiction",
+    "rating": "5.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/8Bi5McvxG6tuaoYwMbrc5MBkoA3.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/A.Sense.Of.Dread.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Jodi Thelen, Iris Svis, Daria Volynska, Kevin McCorkle, Artur Lago-V, Michael Peter Bolus",
+    "trailer": "https://www.youtube.com/watch?v=sf3mcfsoOFY",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-11",
+    "genre": "Mystery, Thriller, Science Fiction",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/lAlEvKOXVDGyRVNX9ZFwCeswGYg.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796027809985,
     "title": "By the Throat (2026)",
     "category": "Hollywood, Horror",
