@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796040776701,
+    "title": "Summerween (2026)",
+    "category": "Hollywood, Horror, Thriller",
+    "rating": "6.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/oCsyamu5ixofd3yyK9gD7pGfCiF.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Summerween.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Clint Morrison, Sophia Sabol, Cole Chapleski, Brian Latimer, Chase Breithoff, Jihad Milhem",
+    "trailer": "https://www.youtube.com/watch?v=KYi2iCjUXJs",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-26",
+    "genre": "Horror, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/25N840Us9DC7JY6WSxKCsHSjDsu.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040742227,
     "title": "Landship (2026)",
     "category": "Hollywood, War",
