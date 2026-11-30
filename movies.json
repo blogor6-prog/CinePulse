@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796042110235,
+    "title": "Kill Trip (2026)",
+    "category": "Hollywood, Horror, Thriller",
+    "rating": "5.9",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/qHEXW63p1NcuoyCGQHDroi4HV9V.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Kill.Trip.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Tate Christensen, Diletta Guglielmi, Stelio Savante, Corin Nemec, Brian Latimer, Samaire Armstrong",
+    "trailer": "https://www.youtube.com/watch?v=Ay_sd39xtBo",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-17",
+    "genre": "Horror, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/9NkPCbhywlcINLUKQOGNHNp1ALk.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796042055852,
     "title": "Aria-Remix (2026)",
     "category": "Hollywood, Comedy, Fantasy, Horror, Romance",
