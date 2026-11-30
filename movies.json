@@ -1,5 +1,36 @@
 [
   {
+    "id": 1796043152132,
+    "title": "Ashes (2026)",
+    "category": "Hollywood, Crime, Drama",
+    "rating": "5.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/fAg6PR6jOGRf7MunIJMUQOgsFr8.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Ashes.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Will Brandt, Harry Eden, Robert LaSardo, Ruby Modine, Gio Randazzo, Elena Sahagun",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-04-07",
+    "genre": "Crime, Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [],
+    "draft": false
+  },
+  {
     "id": 1796043117243,
     "title": "Turn 2 (2026)",
     "category": "Hollywood, Drama",
