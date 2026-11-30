@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796040615181,
+    "title": "The Invite (2026)",
+    "category": "Hollywood, Comedy, Drama, Romance",
+    "rating": "7.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Invite.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Olivia Wilde, Seth Rogen, Penélope Cruz, Edward Norton, Rachel Thurow, Mario Valdez",
+    "trailer": "https://www.youtube.com/watch?v=nelkiuezJxg",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Spanish - French",
+    "releaseDate": "2026-06-25",
+    "genre": "Comedy, Drama, Romance",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "https://image.tmdb.org/t/p/w500/bs32Ds4L8VADGjBVasSK1ASU7OW.jpg",
+      "https://image.tmdb.org/t/p/w500/w83IdXDgD2g82cWqJnbiYf8UQTR.jpg",
+      "https://image.tmdb.org/t/p/w500/9DDQmfhXqiDYFsWa1T6V2omBuE8.jpg",
+      "https://image.tmdb.org/t/p/w500/kLA1GqiOEyVgXxgNqLoCr7bYcqu.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040583121,
     "title": "Death on the Brandywine (2026)",
     "category": "Hollywood, Mystery",
