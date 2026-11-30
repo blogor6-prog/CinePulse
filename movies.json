@@ -1,5 +1,40 @@
 [
   {
+    "id": 1796027529495,
+    "title": "Finnegan's Foursome (2026)",
+    "category": "Hollywood, Comedy, Drama",
+    "rating": "5.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/bmFdsOFHipMvqult9MNnUhrwaFS.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Finnegans.Foursome.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Edward Burns, Brian d'Arcy James, Erica Hernandez, Brian Muller, Ian McElhinney, Naoimh Whelton",
+    "trailer": "https://www.youtube.com/watch?v=cEC2xYCmRfc",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-07",
+    "genre": "Comedy, Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/iSAWSBZYJS6th4E6W1AbcYtCL1W.jpg",
+      "https://image.tmdb.org/t/p/w500/3FZMiuGkPRbutTTqqyOfhvGeop2.jpg",
+      "https://image.tmdb.org/t/p/w500/kChnGewGWxcV2qlwDovlYfgZFha.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796027403889,
     "title": "Homage (2026)",
     "category": "Hollywood, Crime, Drama",
