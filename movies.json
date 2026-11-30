@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025693831,
+    "title": "Achilles Returns (2026)",
+    "category": "Hollywood, Fantasy, Action, Romance",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/1K6o5Tdno278HYHmsxDQtjgxw5m.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Achilles.Returns.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "George Tounas, Manulies Pajda, Sabrina Culver, Jannis Sky, Céline Monjoie, Matteo Pasquini",
+    "trailer": "https://www.youtube.com/watch?v=EkKtvnmDZbQ",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-25",
+    "genre": "Fantasy, Action, Romance",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/dpxJsYFONEFN2fLdZ1LGvJDdERd.jpg",
+      "https://image.tmdb.org/t/p/w500/cKFE6XdFRaKFYa0Hczs0NMWzIMq.jpg",
+      "https://image.tmdb.org/t/p/w500/4D5mmZS8Jml90vflzuvBr0Y1iFE.jpg",
+      "https://image.tmdb.org/t/p/w500/hXNygSi5AwhDqg0DEKdIg1hrX38.jpg",
+      "https://image.tmdb.org/t/p/w500/trPgFR4DQS8kaiBdqfskQsaAzyx.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025665147,
     "title": "Man Across The Street (2026)",
     "category": "Hollywood, Thriller, Horror",
