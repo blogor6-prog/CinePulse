@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025418260,
+    "time": "30/11/2026, 13:56:58",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Under Suspicion: Kate McCann (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025368082,
     "time": "30/11/2026, 13:56:08",
     "admin": "Main Admin",
