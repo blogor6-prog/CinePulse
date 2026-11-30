@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796026082940,
+    "time": "30/11/2026, 14:08:02",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Legend of Van Dorn (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796026052416,
     "time": "30/11/2026, 14:07:32",
     "admin": "Main Admin",
