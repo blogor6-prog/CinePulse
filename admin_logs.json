@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796027531182,
+    "time": "30/11/2026, 14:32:11",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Finnegan's Foursome (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796027406666,
     "time": "30/11/2026, 14:30:06",
     "admin": "Main Admin",
