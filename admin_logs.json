@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796044280952,
+    "time": "30/11/2026, 19:11:20",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Alterity (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796044251652,
     "time": "30/11/2026, 19:10:51",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Saccharine (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796025561106,
-    "time": "30/11/2026, 13:59:21",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Worth More Than Gold (2026)",
     "details": "Published"
   }
 ]
