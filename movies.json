@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796040552970,
+    "title": "Supergirl (2026)",
+    "category": "Hollywood, Action, Adventure, Science Fiction",
+    "rating": "6.6",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/SuperGirl.2026.1080p.V2-HDTC.Hindi-English.LiNE.x264-HDHub4u.Ms.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Milly Alcock, Eve Ridley, Matthias Schoenaerts, Jason Momoa, David Krumholtz, Emily Beecham",
+    "trailer": "https://www.youtube.com/watch?v=rbLyjarG_bU",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-24",
+    "genre": "Action, Adventure, Science Fiction",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/heZQmyNvkH236ha2M3JckdUQQqb.jpg",
+      "https://image.tmdb.org/t/p/w500/4X2YSe8PaYbsBqX3TDmmIU4vOju.jpg",
+      "https://image.tmdb.org/t/p/w500/54KIfdTEzOliHDKx0OkzYGqAICx.jpg",
+      "https://image.tmdb.org/t/p/w500/cbyslfazMuDUGt4W6QcO3cKq8xj.jpg",
+      "https://image.tmdb.org/t/p/w500/70GFlSR8e4A4sUZtWril19Cucy7.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040518997,
     "title": "Little Brother (2026)",
     "category": "Hollywood, Comedy",
