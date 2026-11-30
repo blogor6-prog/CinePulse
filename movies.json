@@ -1,5 +1,36 @@
 [
   {
+    "id": 1796027561876,
+    "title": "Wrong One (2026)",
+    "category": "Hollywood, Action",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/hA70JfHlqPEAfagaeKQQUO7mrN8.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Wrong.One.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-08",
+    "genre": "Action",
+    "addedDate": "2026-11-30",
+    "screenshots": [],
+    "draft": false
+  },
+  {
     "id": 1796027529495,
     "title": "Finnegan's Foursome (2026)",
     "category": "Hollywood, Comedy, Drama",
