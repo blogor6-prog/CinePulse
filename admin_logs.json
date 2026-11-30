@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041952048,
+    "time": "30/11/2026, 18:32:32",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Descendants: Wicked Wonderland (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041916218,
     "time": "30/11/2026, 18:31:56",
     "admin": "Main Admin",
