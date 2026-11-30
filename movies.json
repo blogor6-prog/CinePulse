@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796043496551,
+    "title": "Soulm8te (2026)",
+    "category": "Hollywood, Horror, Science Fiction, Thriller",
+    "rating": "7.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/aRfFP8stzodl0bo8ywoNZXdaVwo.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/SOULM8TE.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "David Rysdahl, Lily Sullivan, Claudia Doumit, Arty Froushan, Elijah Isaiah Cook, Mara Huf",
+    "trailer": "https://www.youtube.com/watch?v=DF9I1wLlXbk",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-31",
+    "genre": "Horror, Science Fiction, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/7t6f6VxA2ZXbbZSVctgt7bZG2DI.jpg",
+      "https://image.tmdb.org/t/p/w500/ebcOSaZLxdCMHDjJJQzx5PiEyzl.jpg",
+      "https://image.tmdb.org/t/p/w500/wpcH4b55vjkGOFCtydwIRC68nUN.jpg",
+      "https://image.tmdb.org/t/p/w500/hTCQBDHPUE92CTRQdD1Wb0aIysC.jpg",
+      "https://image.tmdb.org/t/p/w500/pWokAXaDOg4Rc5YLE6oW60myIl7.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796043462322,
     "title": "Where Is Your Faith (2026)",
     "category": "Hollywood, Drama",
