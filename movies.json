@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796041144574,
+    "title": "Young Washington (2026)",
+    "category": "Hollywood, History, War, Drama",
+    "rating": "7.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/6CdoTKnRQHJkjRGxTefFGkPQplB.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Young.Washington.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "William Franklyn-Miller, Ben Kingsley, Mary-Louise Parker, Leo Hanna, Mia Rodgers, Joel David Smallbone",
+    "trailer": "https://www.youtube.com/watch?v=LJek-kc384w",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-02",
+    "genre": "History, War, Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
+      "https://image.tmdb.org/t/p/w500/hJONsNHRzm8VlucZjctmAhlTDv9.jpg",
+      "https://image.tmdb.org/t/p/w500/b6tKyfsspIfB7TwCBxTEpt3nqLO.jpg",
+      "https://image.tmdb.org/t/p/w500/yjBGTpd5B1eRP5HjwUSNvJs8Mi8.jpg",
+      "https://image.tmdb.org/t/p/w500/q782QZF5RqRiq4CtF94jFDuIc5H.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041110578,
     "title": "Don't F with Mary Jane (2026)",
     "category": "Hollywood, Thriller, Comedy",
