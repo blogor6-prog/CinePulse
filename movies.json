@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796028130607,
+    "title": "The Death of Robin Hood (2026)",
+    "category": "Hollywood, Adventure, Drama, Action",
+    "rating": "6.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/13MmRwmG5NmaMfU8qNrtgGXisiD.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Death.Of.Robin.Hood.2026.RETAIL.DKSUBS.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Hugh Jackman, Jodie Comer, Bill Skarsgård, Murray Bartlett, Noah Jupe, Jade Croot",
+    "trailer": "https://www.youtube.com/watch?v=tlSDDuWxO_0",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-18",
+    "genre": "Adventure, Drama, Action",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
+      "https://image.tmdb.org/t/p/w500/pwTMQFylIJ2pFJV0yJpcAoihcNI.jpg",
+      "https://image.tmdb.org/t/p/w500/aM3pduSU53VjcALWOfLWNw8v2TI.jpg",
+      "https://image.tmdb.org/t/p/w500/emGqapsbVGowcZ1AyvBxlVoEix9.jpg",
+      "https://image.tmdb.org/t/p/w500/yw8FhuMvhJSy4zotEuCyk5bZ230.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796028103218,
     "title": "Leviticus (2026)",
     "category": "Hollywood, Horror, Romance",
