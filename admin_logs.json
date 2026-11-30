@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796040116319,
+    "time": "30/11/2026, 18:01:56",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Pickleball (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796040084672,
     "time": "30/11/2026, 18:01:24",
     "admin": "Main Admin",
