@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796042984280,
+    "time": "30/11/2026, 18:49:44",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Due West (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796042950451,
     "time": "30/11/2026, 18:49:10",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Add Movie",
     "target": "The Gospel of Christmas (2026)",
     "details": "Published"
-  },
-  {
-    "id": 1796023624741,
-    "time": "30/11/2026, 13:27:04",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "ON (5s)"
   }
 ]
