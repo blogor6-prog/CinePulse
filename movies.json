@@ -1,5 +1,40 @@
 [
   {
+    "id": 1796027632818,
+    "title": "Let's Love (2026)",
+    "category": "Hollywood, Romance, Comedy",
+    "rating": "6.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/oIBCo9NCFTXe1v49DTUHlYXcQx4.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Lets.Love.2026.NORDIC.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Malin Akerman, Martin Freeman, Josh Hutcherson, Jess Weixler, Chloé Jouannet, Richard Elis",
+    "trailer": "https://www.youtube.com/watch?v=AuB3cWNDZ8M",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-09",
+    "genre": "Romance, Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/mRVWXAlLT47hxsjlBIffRfW58tf.jpg",
+      "https://image.tmdb.org/t/p/w500/iDEvWfO4ztKcPBdtwrJCW8TACym.jpg",
+      "https://image.tmdb.org/t/p/w500/7oHHyE3X3jyRexNLw7cO1MYqBwD.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796027598114,
     "title": "Lycaon (2026)",
     "category": "Hollywood, Horror",
