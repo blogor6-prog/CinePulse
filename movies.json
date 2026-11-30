@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025326136,
+    "title": "Passenger (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "7.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/2sOEJzhPzjTkZSlPbGxOJ7xgIyS.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Passenger.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Lou Llobell, Jacob Scipio, Joseph Lopez, Melissa Leo, Miles Fowler, Alan Trong",
+    "trailer": "https://www.youtube.com/watch?v=eNIn8kW1kyE",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-20",
+    "genre": "Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/iyW6c3kvzFo37Gi0BJgr5EBh8a.jpg",
+      "https://image.tmdb.org/t/p/w500/3pDfu71mrzSuFYyIfnKEjt8z4BC.jpg",
+      "https://image.tmdb.org/t/p/w500/tjGPixIM1DQUiPtFJ4OvHfS2Pfk.jpg",
+      "https://image.tmdb.org/t/p/w500/x0TqMNcLyZ9BcwSWcpvzGabGSqq.jpg",
+      "https://image.tmdb.org/t/p/w500/hl7FEzMqgpsD0RfwMzskzQoiD1M.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025245729,
     "title": "The Mandalorian and Grogu (2026)",
     "category": "Hollywood, Action, Adventure, Science Fiction",
