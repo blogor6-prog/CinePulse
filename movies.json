@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796024808495,
+    "title": "Love Language (2026)",
+    "category": "Hollywood, Romance, Comedy",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/sCQde3BSMpDgA1qpE0zzboFdwl0.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Love.Language.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Chloë Grace Moretz, Anthony Ramos, Manny Jacinto, Isabel May, Lukas Gage, Billie Lourd",
+    "trailer": "https://www.youtube.com/watch?v=hrXydegMePY",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-10-23",
+    "genre": "Romance, Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/snrOynVdMOZVA8aCxOAK9kBRQLm.jpg",
+      "https://image.tmdb.org/t/p/w500/2reWDfgqvrUmA05y6UCKb2UXNvP.jpg",
+      "https://image.tmdb.org/t/p/w500/x8t7nLfVN4uLEYU0RcOjYKMA22Z.jpg",
+      "https://image.tmdb.org/t/p/w500/jZpYaaUo9MBI5FgRL4rvMRBfWoO.jpg",
+      "https://image.tmdb.org/t/p/w500/2eES4qEggjs1mf8TJskJjLSftmB.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796024774468,
     "title": "Killer Card (2026)",
     "category": "Drama",
