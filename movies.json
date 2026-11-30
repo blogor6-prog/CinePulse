@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025495427,
+    "title": "Tuner (2026)",
+    "category": "Hollywood, Crime, Romance, Music",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/Tuner.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Leo Woodall, Dustin Hoffman, Lior Raz, Havana Rose Liu, Tovah Feldshuh, Gil Cohen",
+    "trailer": "https://www.youtube.com/watch?v=HYxzyLVJORA",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Hebrew - Korean",
+    "releaseDate": "2026-05-21",
+    "genre": "Crime, Romance, Music",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+      "https://image.tmdb.org/t/p/w500/sT5Inhc0aaReSZoufWgfJTQUbKp.jpg",
+      "https://image.tmdb.org/t/p/w500/jLuDMKRriFxuGpPuESD1nEXCB8i.jpg",
+      "https://image.tmdb.org/t/p/w500/5k0SdQeQV2xEaGBXG1Oc8d05bkL.jpg",
+      "https://image.tmdb.org/t/p/w500/rwqQn4F32WTyl1kRob86rRBCj90.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025451553,
     "title": "Finding Emily (2026)",
     "category": "Hollywood, Romance, Comedy",
