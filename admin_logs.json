@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796044073471,
+    "time": "30/11/2026, 19:07:53",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Return of the Living Dead",
+    "details": "Published"
+  },
+  {
     "id": 1796044012348,
     "time": "30/11/2026, 19:06:52",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Under Suspicion: Kate McCann (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796025368082,
-    "time": "30/11/2026, 13:56:08",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Speed Demon (2026)",
     "details": "Published"
   }
 ]
