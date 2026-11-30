@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796043119614,
+    "time": "30/11/2026, 18:51:59",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Turn 2 (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796043080600,
     "time": "30/11/2026, 18:51:20",
     "admin": "Main Admin",
@@ -1334,15 +1343,6 @@
   {
     "id": 1796023873846,
     "time": "30/11/2026, 13:31:13",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "ON (5s)"
-  },
-  {
-    "id": 1796023822739,
-    "time": "30/11/2026, 13:30:22",
     "admin": "Main Admin",
     "role": "Super Admin",
     "action": "Update Ads",
