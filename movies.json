@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796027670320,
+    "title": "Final Diagnosis (2025)",
+    "category": "Hollywood, Thriller, Drama, Crime",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/lmdLLhhqj5oTRjhSS4V1yAKc06C.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/Final.Diagnosis.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Paweł Sakowski, Tiffany Wolff, Daniel Mavrov, Sara Key, Denzel Guy, Gregory DePetro",
+    "trailer": "https://www.youtube.com/watch?v=wEQxm6zl9Lw",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Spanish",
+    "releaseDate": "2025-03-01",
+    "genre": "Thriller, Drama, Crime",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/ikrX3bhGQpSBRdrl05mj9oppo5t.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796027632818,
     "title": "Let's Love (2026)",
     "category": "Hollywood, Romance, Comedy",
