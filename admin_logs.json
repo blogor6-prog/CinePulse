@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796043178912,
+    "time": "30/11/2026, 18:52:58",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "A Wicked Muse (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796043154282,
     "time": "30/11/2026, 18:52:34",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Add Movie",
     "target": "The Last Temptation of Becky (2026)",
     "details": "Published"
-  },
-  {
-    "id": 1796024179503,
-    "time": "30/11/2026, 13:36:19",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "CinePatch Engine",
-    "target": "5 Second Unlock Timer",
-    "details": "Active"
   }
 ]
