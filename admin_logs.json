@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041175833,
+    "time": "30/11/2026, 18:19:35",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Bay (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041146772,
     "time": "30/11/2026, 18:19:06",
     "admin": "Main Admin",
