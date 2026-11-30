@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796026807462,
+    "title": "Affection (2026)",
+    "category": "Hollywood, Horror, Science Fiction",
+    "rating": "5.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/3b3wC8JFjURlMsFj9gqbv0SyTJs.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/Affection.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Jessica Rothe, Joseph Cross, Julianna Layne",
+    "trailer": "https://www.youtube.com/watch?v=_3IZzygr-HA",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-08",
+    "genre": "Horror, Science Fiction",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/a7VEgrESjAnoAUgonPEDXkzol2f.jpg",
+      "https://image.tmdb.org/t/p/w500/r1ehO675vZAsYvjHPQlWp2KPJTI.jpg",
+      "https://image.tmdb.org/t/p/w500/gJ5xlCW2MXJWW4AUJo62NKIlvYz.jpg",
+      "https://image.tmdb.org/t/p/w500/j6zi2ecfWzHnuIABmidbYE7HqUA.jpg",
+      "https://image.tmdb.org/t/p/w500/ggFwpYBtA3aiYiguI1TVwGXK3Vi.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796026702238,
     "title": "Office Romance (2026)",
     "category": "Hollywood, Romance, Comedy",
