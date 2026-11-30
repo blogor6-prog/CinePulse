@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796040211958,
+    "time": "30/11/2026, 18:03:31",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Carolina Caroline (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796040184412,
     "time": "30/11/2026, 18:03:04",
     "admin": "Main Admin",
