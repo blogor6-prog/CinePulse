@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796042832939,
+    "time": "30/11/2026, 18:47:12",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Hadestown: The Musical (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796042798798,
     "time": "30/11/2026, 18:46:38",
     "admin": "Main Admin",
