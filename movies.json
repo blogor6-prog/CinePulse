@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025063463,
+    "title": "Clean Hands (2026)",
+    "category": "Hollywood, Crime, Drama",
+    "rating": "5.8",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/szIEtkFLOMsPX6AVQSfzalNEEDd.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Clean.Hands.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Zach Braff, Esther McGregor, Holt McCallany, Abigail Spencer, Lucas Till, E. Roger Mitchell",
+    "trailer": "https://www.youtube.com/watch?v=p0izMCPGdGE",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-10-16",
+    "genre": "Crime, Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/py3XG3mFkdVMcw7VwfZ4HaXZIIU.jpg",
+      "https://image.tmdb.org/t/p/w500/vNUToHrHkE9OvRsv8MyBYdm2QJN.jpg",
+      "https://image.tmdb.org/t/p/w500/bZ7enV1QxKrwMBlw8IousVBpYU.jpg",
+      "https://image.tmdb.org/t/p/w500/zTldHvKohakH3guBPd3QCetUct8.jpg",
+      "https://image.tmdb.org/t/p/w500/xydjgYh9hG3q6P3S5UN3vViKxZi.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025028770,
     "title": "Masterplan (2026)",
     "category": "Hollywood, Action, Thriller",
