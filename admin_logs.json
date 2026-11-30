@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796040306372,
+    "time": "30/11/2026, 18:05:06",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Beliath (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796040279528,
     "time": "30/11/2026, 18:04:39",
     "admin": "Main Admin",
