@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041505686,
+    "time": "30/11/2026, 18:25:05",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Gail Daughtry and the Celebrity Sex Pass (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041469335,
     "time": "30/11/2026, 18:24:29",
     "admin": "Main Admin",
