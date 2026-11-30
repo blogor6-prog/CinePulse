@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796024810407,
+    "time": "30/11/2026, 13:46:50",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Love Language (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796024776104,
     "time": "30/11/2026, 13:46:16",
     "admin": "Main Admin",
