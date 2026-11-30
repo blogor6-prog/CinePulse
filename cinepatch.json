@@ -1,5 +1,15 @@
 [
   {
+    "id": 1796053867598,
+    "name": "How to Download Button",
+    "enabled": true,
+    "targetSelector": "",
+    "css": ".how-to-dl-btn {\n  width: 100%;\n  background: linear-gradient(135deg, #2563eb, #0284c7);\n  color: #ffffff;\n  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);\n}",
+    "html": "<a href=\"https://drive.google.com/file/d/1zJ4moGRyp-aCi2VuN-nO8hVNL5Ed1-1X/view?usp=drivesdk\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"cine-btn how-to-dl-btn\" onclick=\"if(typeof openSafeUrl==='function'){openSafeUrl(this.href); return false;}\">🎬 How to Download Video? (Watch Tutorial)</a>",
+    "js": "",
+    "updatedAt": "30/11/2026, 21:51:07"
+  },
+  {
     "id": 1796042280511,
     "name": "Unlimited Pagination",
     "enabled": true,
