@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796042014067,
+    "title": "The Girl We Let In (2026)",
+    "category": "Hollywood, Horror, Thriller",
+    "rating": "7.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/lqlMpXnO44LJ7Uvbswile8DMTIY.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The%20Girl%20We%20Let%20In.2026.1080p.Relay.WEB-DL.AAC2.0.H.264-BobDobbs.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Veronika Babina, Olivia Mignone, Ryan Callaway, Clementine Benstock, Winnie Penkethman, Sasha Pearson",
+    "trailer": "https://www.youtube.com/watch?v=FBNi-m1Xy7Y",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-17",
+    "genre": "Horror, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/m8kyEWrcNLNUuUu5OuL0BtzrIpF.jpg",
+      "https://image.tmdb.org/t/p/w500/yALf8ug8su7WHM9KJOwgqdUkimA.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041982370,
     "title": "Horsegirls (2026)",
     "category": "Hollywood, Drama, Comedy",
