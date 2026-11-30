@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796043042732,
+    "title": "Haunted Heist (2026)",
+    "category": "Hollywood, Horror, Comedy",
+    "rating": "7.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/fpSuBrNV6wRO2qtPwu27JpHkhzl.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/Haunted.Heist.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Tiffany Haddish, Andrew Bachelor, Karlous Miller, Lil Rel Howery, Brett Gelman, Ari Dayan",
+    "trailer": "https://www.youtube.com/watch?v=HxQ1lws1AFA",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-24",
+    "genre": "Horror, Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/ttJf17wtEXpt3OCKEY3JkUpwHnO.jpg",
+      "https://image.tmdb.org/t/p/w500/qENUVqurvCR1OW4vmp6N7QDBO9p.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796043015655,
     "title": "Geo-Storm (2026)",
     "category": "Hollywood, Action, Drama",
