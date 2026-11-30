@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025368082,
+    "time": "30/11/2026, 13:56:08",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Speed Demon (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025327530,
     "time": "30/11/2026, 13:55:27",
     "admin": "Main Admin",
