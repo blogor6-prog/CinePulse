@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796043154282,
+    "time": "30/11/2026, 18:52:34",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Ashes (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796043119614,
     "time": "30/11/2026, 18:51:59",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "CinePatch Engine",
     "target": "5 Second Unlock Timer",
     "details": "Active"
-  },
-  {
-    "id": 1796023873846,
-    "time": "30/11/2026, 13:31:13",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Update Ads",
-    "target": "ads.json",
-    "details": "ON (5s)"
   }
 ]
