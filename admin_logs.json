@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796047435579,
+    "time": "30/11/2026, 20:03:55",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Last Assassins (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796047401069,
     "time": "30/11/2026, 20:03:21",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Shocktopus (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796025760583,
-    "time": "30/11/2026, 14:02:40",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Tom Clancy's Jack Ryan: Ghost War (2026)",
     "details": "Published"
   }
 ]
