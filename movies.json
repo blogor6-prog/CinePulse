@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025758616,
+    "title": "Tom Clancy's Jack Ryan: Ghost War (2026)",
+    "category": "Hollywood, Action, Thriller",
+    "rating": "6.9",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/8ehYxUh5MWE41AeE9gkHE8DKzvB.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Jack.Ryan.Ghost.War.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "John Krasinski, Wendell Pierce, Sienna Miller, Michael Kelly, Max Beesley, Betty Gabriel",
+    "trailer": "https://www.youtube.com/watch?v=-4ZVFspRn3M",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-20",
+    "genre": "Action, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/dd31qJxOarrHyGZwYsCzOjobQzP.jpg",
+      "https://image.tmdb.org/t/p/w500/69KkxROnZoJdQAulnY5B7Gx6D7Z.jpg",
+      "https://image.tmdb.org/t/p/w500/aRCUDEpevKihua56U24Wl3Voh6L.jpg",
+      "https://image.tmdb.org/t/p/w500/81bhMcDJFZNCKjm1wRTPIHpWWwa.jpg",
+      "https://image.tmdb.org/t/p/w500/cdefY0RPcUKgdJVtfl9rvyTWvpF.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025725829,
     "title": "Pressure (2026)",
     "category": "Hollywood, Thriller, History, War",
