@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796044279170,
+    "title": "Alterity (2026)",
+    "category": "Hollywood, Science Fiction",
+    "rating": "3.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/aejbApLtxzBItn9CTIOYtKlUmlx.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Alterity.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Emi Curia, Bryan Eubank, Lucas Hart, Kelvin Hodge, Brittney Rae, Kim Sandwich",
+    "trailer": "https://www.youtube.com/watch?v=n-9jkGIoZ8I",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Japanese",
+    "releaseDate": "2026-08-07",
+    "genre": "Science Fiction",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/7DBqunpfY7shtab0cnLIUsCrrpL.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796044248292,
     "title": "The Last House (2026)",
     "category": "Hollywood, Horror, Science Fiction",
