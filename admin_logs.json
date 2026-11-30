@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796039975436,
+    "time": "30/11/2026, 17:59:35",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Get Out (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796028166272,
     "time": "30/11/2026, 14:42:46",
     "admin": "Main Admin",
