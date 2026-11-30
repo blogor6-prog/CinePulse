@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796023769265,
+    "title": "Frequency of Fear (2026)",
+    "category": "Hollywood, Drama, Thriller",
+    "rating": "8.3",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/zzxWBdkOWDzOhUD7BdpKKlylAMn.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Frequency.Of.Fear.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Doron Ben-David, Itzik Cohen, Marina Maximilian Blumin, Daniella Pick, Ariel Yagen, Emily Austin",
+    "trailer": "https://www.youtube.com/watch?v=7f-8kO-YY1A",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Arabic",
+    "releaseDate": "2026-11-05",
+    "genre": "Drama, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/uhPybdQtmsHmzU7Fc3R8zaW1jZF.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796023722207,
     "title": "The 12 Dates of Christmas (2026)",
     "category": "Hollywood, Comedy, Romance",
