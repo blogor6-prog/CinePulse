@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796043077186,
+    "title": "On the Sea (2025)",
+    "category": "Hollywood, Drama, Romance",
+    "rating": "7.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/hP4JpQe7F7rcs5lOH97fM7kaSFs.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/On.The.Sea.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Barry Ward, Lorne MacFadyen, Liz White, Henry Lawfull, Celyn Jones, Leisa Gwenllian",
+    "trailer": "https://www.youtube.com/watch?v=od_S8t86F0M",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2025-11-21",
+    "genre": "Drama, Romance",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/eskKodKZgrh6gOK58MZiyxA5u9v.jpg",
+      "https://image.tmdb.org/t/p/w500/4iB4vfsxfyVX7LkMeFpSCNibDZF.jpg",
+      "https://image.tmdb.org/t/p/w500/vlmvYa0r4aU6kzrYblr7F9iGXs1.jpg",
+      "https://image.tmdb.org/t/p/w500/wdy7TUJom58vwIFpx0h5Z8pix3l.jpg",
+      "https://image.tmdb.org/t/p/w500/yS3Eb0vnlN3gwiMsuPVRp91jDVx.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796043042732,
     "title": "Haunted Heist (2026)",
     "category": "Hollywood, Horror, Comedy",
