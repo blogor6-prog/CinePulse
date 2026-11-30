@@ -1,5 +1,36 @@
 [
   {
+    "id": 1796042055852,
+    "title": "Aria-Remix (2026)",
+    "category": "Hollywood, Comedy, Fantasy, Horror, Romance",
+    "rating": "2.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/d3m7c4XCS2bpSNaQDXo34mbLXZQ.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Aria-Remix.2026.1080p.Fawesome.WEB-DL.AAC2.0.H.264-BobDobbs.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Jennifer Bales, Bonnie King, Mark Richardson, Jason Miramontes, Vanessa Mari Evans",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-17",
+    "genre": "Comedy, Fantasy, Horror, Romance",
+    "addedDate": "2026-11-30",
+    "screenshots": [],
+    "draft": false
+  },
+  {
     "id": 1796042014067,
     "title": "The Girl We Let In (2026)",
     "category": "Hollywood, Horror, Thriller",
