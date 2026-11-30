@@ -1,15 +1,5 @@
 [
   {
-    "id": 1796053867598,
-    "name": "How to Download Button",
-    "enabled": true,
-    "targetSelector": "",
-    "css": ".how-to-dl-btn {\n  width: 100%;\n  background: linear-gradient(135deg, #2563eb, #0284c7);\n  color: #ffffff;\n  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);\n}",
-    "html": "",
-    "js": "(function() {\n  if (document.getElementById('howToDownloadBtnWrap')) return;\n  var qc = document.getElementById('qualityContainer');\n  var box = document.getElementById('downloadSectionBox');\n  if (!box) return;\n\n  var wrap = document.createElement('div');\n  wrap.id = 'howToDownloadBtnWrap';\n  wrap.style.marginTop = '12px';\n\n  var btn = document.createElement('a');\n  btn.href = 'https://drive.google.com/file/d/1zJ4moGRyp-aCi2VuN-nO8hVNL5Ed1-1X/view?usp=drivesdk';\n  btn.target = '_blank';\n  btn.rel = 'noopener noreferrer';\n  btn.className = 'cine-btn how-to-dl-btn';\n  btn.textContent = '🎬 How to Download Video? (Watch Tutorial)';\n  btn.onclick = function(e) {\n    if (typeof openSafeUrl === 'function') {\n      e.preventDefault();\n      openSafeUrl(this.href);\n    }\n  };\n\n  wrap.appendChild(btn);\n  if (qc && qc.parentNode === box) {\n    qc.insertAdjacentElement('afterend', wrap);\n  } else {\n    box.appendChild(wrap);\n  }\n})();",
-    "updatedAt": "30/11/2026, 22:00:43"
-  },
-  {
     "id": 1796042280511,
     "name": "Unlimited Pagination",
     "enabled": true,
