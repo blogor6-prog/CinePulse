@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796041600988,
+    "title": "Night Nurse (2026)",
+    "category": "Hollywood, Drama, Thriller",
+    "rating": "4.8",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/cvj1d5avMYRxK8FVpq07UqLrcbZ.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Night.Nurse.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Cemre Paksoy, Bruce McKenzie, Eléonore Hendricks, Colleen Rose Trundy, Mimi Rogers, Jessica Krolik",
+    "trailer": "https://www.youtube.com/watch?v=JP8Xj5_6VSE",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-10",
+    "genre": "Drama, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/dcJFy0rtVZp4LqPw1aqyxa046VP.jpg",
+      "https://image.tmdb.org/t/p/w500/saKufX0yW9JyejqrTjzXu9X5Nq4.jpg",
+      "https://image.tmdb.org/t/p/w500/kimRZJfddA8vtCUElBHGz49lW9G.jpg",
+      "https://image.tmdb.org/t/p/w500/7ykeRTOehdQe01BIyppZbuTF8aq.jpg",
+      "https://image.tmdb.org/t/p/w500/x2VfQHShH17Ir43lBCZMSQmpotb.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041570949,
     "title": "Dread (2026)",
     "category": "Hollywood, Horror",
