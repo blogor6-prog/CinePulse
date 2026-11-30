@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025366305,
+    "title": "Speed Demon (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "4.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/gP7maqMVoQPXYi1rtCJ1kpSpNTA.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Speed.Demon.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Katie Cassidy, William H. Macy, John Patrick Jordan, Michael Emery, Allen McCullough, Sabrina Schlegel-Mejia",
+    "trailer": "https://www.youtube.com/watch?v=ZOxnYAz7NkY",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-20",
+    "genre": "Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/wivNPOtg6saz1XrCTU3C7sYYFt6.jpg",
+      "https://image.tmdb.org/t/p/w500/u3kOEpTuilGMTvDKW98uxfdSWsG.jpg",
+      "https://image.tmdb.org/t/p/w500/5uK15H9Bne49Mzx6M1HSH8C213b.jpg",
+      "https://image.tmdb.org/t/p/w500/3dot44pdcYKNDwPJJ71suocuswT.jpg",
+      "https://image.tmdb.org/t/p/w500/7f0cxtzF50nvt07fSo5MLBCoNa8.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025326136,
     "title": "Passenger (2026)",
     "category": "Hollywood, Horror",
