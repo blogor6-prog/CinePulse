@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796041535832,
+    "title": "The Floaters (2026)",
+    "category": "Hollywood, Comedy",
+    "rating": "8.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/6VHAOIOO4MJXv19EtW5WFVRWztH.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/The.Floaters.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Jackie Tohn, Sarah Podemski, Aya Cash, Judah Lewis, Nina Bloomgarden, Jake Ryan",
+    "trailer": "https://www.youtube.com/watch?v=gnlVO4OwXzI",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-10",
+    "genre": "Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/p6VH952NTR5ZkZ8GZ2HAE2R3EoR.jpg",
+      "https://image.tmdb.org/t/p/w500/4tNyOid5ZmpMxIm0mHkiDFa8btC.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041502657,
     "title": "Gail Daughtry and the Celebrity Sex Pass (2026)",
     "category": "Hollywood, Comedy",
