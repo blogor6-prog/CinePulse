@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796043900835,
+    "title": "Ice Cream Man (2026)",
+    "category": "Hollywood, Horror, Comedy, Thriller",
+    "rating": "5.3",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/w2dr5aFRtRB1ojcHbCEPlfTXkbf.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Ice.Cream.Man.2026.1080p.WEBRip.x265.10bit.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Ari Millen, Charlie Zeltzer, Shiloh O’Reilly, Kiori Mirza Waldman, Sarah Abbott, Benjamin Byron Davis",
+    "trailer": "https://www.youtube.com/watch?v=Cgw3zNmFtRo",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-03",
+    "genre": "Horror, Comedy, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/3DV7c9FoogMORFGUFDbTcCtzxOr.jpg",
+      "https://image.tmdb.org/t/p/w500/wGmSewWa9pwseOzsDfM1kY64jpY.jpg",
+      "https://image.tmdb.org/t/p/w500/k0U3CFRKlrsedCZgpKXvKAOua4E.jpg",
+      "https://image.tmdb.org/t/p/w500/hjF1rzTDR7YvnJUcH2SfP48w492.jpg",
+      "https://image.tmdb.org/t/p/w500/giekwhdwa8SFtfPi0mOn5uvkXJ0.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796043873149,
     "title": "Spider-Man: Brand New Day (2026)",
     "category": "Hollywood, Science Fiction, Action, Adventure",
