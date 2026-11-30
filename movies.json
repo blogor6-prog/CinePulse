@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796026639039,
+    "title": "Obsession (2026)",
+    "category": "Hollywood, Horror, Thriller",
+    "rating": "8.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Obsession.2026.1080p.Dual%5BEnglish-Spanish%5D.AAC.h264.ESub.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Michael Johnston, Inde Navarrette, Cooper Tomlinson, Megan Lawless, Andy Richter, Haley Fitzgerald",
+    "trailer": "https://www.youtube.com/watch?v=gMC8kkwbIQQ",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-13",
+    "genre": "Horror, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
+      "https://image.tmdb.org/t/p/w500/uoTZOIXnkcTgJe1emITpsQq7sPu.jpg",
+      "https://image.tmdb.org/t/p/w500/diOZbaDnB2CIilwd0527AB1qMvW.jpg",
+      "https://image.tmdb.org/t/p/w500/r013C8Me2bZ0pUi0OWJRh0h7MzT.jpg",
+      "https://image.tmdb.org/t/p/w500/4k99kV4R1bbbrsnjR205v91Xbin.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796026465448,
     "title": "Scary Movie (2026)",
     "category": "Hollywood, Comedy",
