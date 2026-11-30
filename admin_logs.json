@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041272880,
+    "time": "30/11/2026, 18:21:12",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Man of War (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041243647,
     "time": "30/11/2026, 18:20:43",
     "admin": "Main Admin",
