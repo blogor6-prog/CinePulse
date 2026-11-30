@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796042950451,
+    "time": "30/11/2026, 18:49:10",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Dink (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796042916702,
     "time": "30/11/2026, 18:48:36",
     "admin": "Main Admin",
@@ -1339,14 +1348,5 @@
     "action": "Update Ads",
     "target": "ads.json",
     "details": "ON (5s)"
-  },
-  {
-    "id": 1796023509479,
-    "time": "30/11/2026, 13:25:09",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Best Pancakes in the County (2026)",
-    "details": "Published"
   }
 ]
