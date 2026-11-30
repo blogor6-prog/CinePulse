@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025245729,
+    "title": "The Mandalorian and Grogu (2026)",
+    "category": "Hollywood, Action, Adventure, Science Fiction",
+    "rating": "7.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/uwMKWjcNID0D9jjplsjkQS2OrB4.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Mandalorian.And.Grogu.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "2K (1440p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Pedro Pascal, Jeremy Allen White, Sigourney Weaver, Brendan Wayne, Lateef Crowder, Steve Blum",
+    "trailer": "https://www.youtube.com/watch?v=uwild1rw7Aw",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Aymara",
+    "releaseDate": "2026-05-20",
+    "genre": "Action, Adventure, Science Fiction",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "https://image.tmdb.org/t/p/w500/wFKDH8nAz7l9iyVobjcNAPTrkNz.jpg",
+      "https://image.tmdb.org/t/p/w500/MJcERawyqGqJdPsOBc0C449hQ9.jpg",
+      "https://image.tmdb.org/t/p/w500/4lj7MZtcIDI2FmZXGkFWh0sNCsq.jpg",
+      "https://image.tmdb.org/t/p/w500/7OedxK0BvSKJ0ZWCPRYADViTBx6.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025207696,
     "title": "The Third Shift a Paranormal Horror Story (2026)",
     "category": "Hollywood, Horror",
