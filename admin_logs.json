@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796026945046,
+    "time": "30/11/2026, 14:22:25",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Signal One (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796026909100,
     "time": "30/11/2026, 14:21:49",
     "admin": "Main Admin",
