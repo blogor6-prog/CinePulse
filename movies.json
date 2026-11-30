@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796042830917,
+    "title": "Hadestown: The Musical (2026)",
+    "category": "Hollywood, Drama, Fantasy, Romance",
+    "rating": "8.9",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/iJNVygzkuOSCOdCPNI1nLSeF7sz.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Hadestown.The.Musical.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Reeve Carney, Eva Noblezada, André De Shields, Patrick Page, Amber Gray, Bella Brown",
+    "trailer": "https://www.youtube.com/watch?v=76Q5TWHslOE",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-23",
+    "genre": "Drama, Fantasy, Romance",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/n2Lx80fUrEp8OZOjfBNx0a7d37u.jpg",
+      "https://image.tmdb.org/t/p/w500/wpMBNRW9RkjQBVs6070sHF7UNQK.jpg",
+      "https://image.tmdb.org/t/p/w500/r4VboHB0N8uDH0IsC6PelHMUHvT.jpg",
+      "https://image.tmdb.org/t/p/w500/jzjBRN40I1rssKs9dj6AMKgBYT4.jpg",
+      "https://image.tmdb.org/t/p/w500/sraGoS2aQcHEjtECCW5s60v1o5b.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796042795987,
     "title": "Penny Lane Is Dead (2026)",
     "category": "Hollywood, Comedy, Horror, Thriller",
