@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796055462370,
+    "time": "30/11/2026, 22:17:42",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Delete CinePatch",
+    "target": "How to Download Button",
+    "details": ""
+  },
+  {
     "id": 1796055333932,
     "time": "30/11/2026, 22:15:33",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "The Breadwinner (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796025923529,
-    "time": "30/11/2026, 14:05:23",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Sold to Death (2026)",
     "details": "Published"
   }
 ]
