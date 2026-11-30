@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796027775204,
+    "time": "30/11/2026, 14:36:15",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Unconnected (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796027745502,
     "time": "30/11/2026, 14:35:45",
     "admin": "Main Admin",
