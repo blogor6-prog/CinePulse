@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025451553,
+    "title": "Finding Emily (2026)",
+    "category": "Hollywood, Romance, Comedy",
+    "rating": "7.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/bfEQ6C702oPsN4kzIiY7n4JsrxF.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Finding.Emily.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Spike Fearn, Angourie Rice, Cora Kirk, Jack Riddiford, Isabella Laughland, Prasanna Puwanarajah",
+    "trailer": "https://www.youtube.com/watch?v=wc2UjmPzN8c",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-21",
+    "genre": "Romance, Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/7Ja28gO6OwncmCA94q2qPyeRrsA.jpg",
+      "https://image.tmdb.org/t/p/w500/eOD1XPRgEdSgbKTACK9uzNPljdE.jpg",
+      "https://image.tmdb.org/t/p/w500/5E1Mz14VaUDxe5K28HEkXNnysW.jpg",
+      "https://image.tmdb.org/t/p/w500/90bIIIF2cWwyeTX5jizsPy8uBTR.jpg",
+      "https://image.tmdb.org/t/p/w500/pNvX7I369C8ETM2DImC709vMe8j.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025416375,
     "title": "Under Suspicion: Kate McCann (2026)",
     "category": "Hollywood, Drama",
