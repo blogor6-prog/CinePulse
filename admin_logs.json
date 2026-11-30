@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796023680229,
+    "time": "30/11/2026, 13:28:00",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Gospel of Christmas (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796023624741,
     "time": "30/11/2026, 13:27:04",
     "admin": "Main Admin",
