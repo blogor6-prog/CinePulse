@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796044106654,
+    "title": "Super Troopers 3 (2026)",
+    "category": "Hollywood, Comedy, Crime, Mystery",
+    "rating": "6.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/VVU42nqsEmUtFpH1d9MHj5BIpF.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Super.Troopers.3.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Jay Chandrasekhar, Kevin Heffernan, Steve Lemme, Paul Soter, Erik Stolhanske, Hannah Simone",
+    "trailer": "https://www.youtube.com/watch?v=cYFevn5frf0",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-06",
+    "genre": "Comedy, Crime, Mystery",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/riezFXKrSq1XNnRLJi3AKIwEV8d.jpg",
+      "https://image.tmdb.org/t/p/w500/4gZ1Diecfy4XTKhfsCkZA3oNEkh.jpg",
+      "https://image.tmdb.org/t/p/w500/rAeT8K51JJJomj0M7WGPC8jt4yi.jpg",
+      "https://image.tmdb.org/t/p/w500/mqO2Q8BeCuESJUVZgwyWRDa9Ux9.jpg",
+      "https://image.tmdb.org/t/p/w500/oU2H07DQVjGMp2vUgrYzso36v15.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796044070793,
     "title": "Return of the Living Dead",
     "category": "Hollywood, Horror, Comedy",
