@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796043117243,
+    "title": "Turn 2 (2026)",
+    "category": "Hollywood, Drama",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/1Ah3ZWbk9MopT0c0UJGMqSsZeaG.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Turn.2.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "James Daughtry, Jackita George, Chris Gordy, Natasha Hall, Charlie Jackson, JoAnna Echols",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-25",
+    "genre": "Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/dbIgR6bbYpMEDKIEWiDkNBks1gm.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796043077186,
     "title": "On the Sea (2025)",
     "category": "Hollywood, Drama, Romance",
