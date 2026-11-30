@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025695456,
+    "time": "30/11/2026, 14:01:35",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Achilles Returns (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025666579,
     "time": "30/11/2026, 14:01:06",
     "admin": "Main Admin",
