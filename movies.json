@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025028770,
+    "title": "Masterplan (2026)",
+    "category": "Hollywood, Action, Thriller",
+    "rating": "6.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/5xmXVd7nCK3tAo34XkO58SxUCip.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Masterplan.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Stanley Tucci, Simona Tabasco, Victor Belmondo, Mark Ivanir, Philippe Uchan, Foëd Amara",
+    "trailer": "https://www.youtube.com/watch?v=gc0t8AfMP6k",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - French - Italian - German",
+    "releaseDate": "2026-10-16",
+    "genre": "Action, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/fAlQZsCOCvxOj0PmFmt4i8IWR2u.jpg",
+      "https://image.tmdb.org/t/p/w500/nhJab93yQdDJa7btFEu9MQ8s2OG.jpg",
+      "https://image.tmdb.org/t/p/w500/2Je5EainyrNszCyhF07Pfkm3m5f.jpg",
+      "https://image.tmdb.org/t/p/w500/bapL59rfXz56C0U9eZg8ezAm8vw.jpg",
+      "https://image.tmdb.org/t/p/w500/dOv2JBMmwcw7TL5auBeBoIbhoO8.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796024998175,
     "title": "Minnie's Midnight Massacre (2026)",
     "category": "Hollywood, Horror, Comedy",
