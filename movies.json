@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796039972439,
+    "title": "The Get Out (2026)",
+    "category": "Hollywood, Action, Thriller",
+    "rating": "6.3",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/zlkeH0s7dDxcnuPcHBqAyXFUxqN.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Bear.Country.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Russell Crowe, Luke Evans, Teresa Palmer, Daniel Zovatto, Josh McConville, Benedict Hardie",
+    "trailer": "https://www.youtube.com/watch?v=oB6HNuKxLmo",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-18",
+    "genre": "Action, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/9Bv4Oki9u3aKZxDCNDcU4N2mttb.jpg",
+      "https://image.tmdb.org/t/p/w500/mDVnHFcxxUJC9TQFVeKh1TJNBzh.jpg",
+      "https://image.tmdb.org/t/p/w500/mVHyU4pnu9b2LWByPGGM0GGCA1v.jpg",
+      "https://image.tmdb.org/t/p/w500/to9R8DbenkykhllymiHXcOw7QDo.jpg",
+      "https://image.tmdb.org/t/p/w500/3EuuBRzOKw00v7FV7MX2slR1AHy.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796028164727,
     "title": "Girls Like Girls (2026)",
     "category": "Hollywood, Romance, Drama",
