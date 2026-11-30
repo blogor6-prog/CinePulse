@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796028103218,
+    "title": "Leviticus (2026)",
+    "category": "Hollywood, Horror, Romance",
+    "rating": "6.8",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Leviticus.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Joe Bird, Stacy Clausen, Mia Wasikowska, Nicholas Hope, Tyallah Bullock, Ewen Leslie",
+    "trailer": "https://www.youtube.com/watch?v=WXuK0vlFxII",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-17",
+    "genre": "Horror, Romance",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/8stjEyaNvZrWAgLODiJoeBDmxza.jpg",
+      "https://image.tmdb.org/t/p/w500/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
+      "https://image.tmdb.org/t/p/w500/t2u97g756eWH9DNIXex3AWob3Sa.jpg",
+      "https://image.tmdb.org/t/p/w500/7y8zWGEjs7tresw4Hzkkf4TdkcL.jpg",
+      "https://image.tmdb.org/t/p/w500/xcGNm0JlkrGpDbgdPSW9mR52tbv.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796028075886,
     "title": "40 Dates and 40 Nights (2026)",
     "category": "Hollywood, Comedy, Romance",
