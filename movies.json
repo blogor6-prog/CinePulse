@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796024618583,
+    "title": "The Last Temptation of Becky (2026)",
+    "category": "Hollywood, Action, Horror, Thriller",
+    "rating": "7.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/nzSx9jiInWGWumMV1n1qyRqrpbq.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Last.Temptation.Of.Becky.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Lulu Wilson, Neil Patrick Harris, Kate Siegel, James Urbaniak, Brandon Flynn, Catherine Walker",
+    "trailer": "https://www.youtube.com/watch?v=aQrxHLuqJCk",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-11-04",
+    "genre": "Action, Horror, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/4IyYpwIUAkWE3CiUEg2YItc4mIv.jpg",
+      "https://image.tmdb.org/t/p/w500/vfhMclXNAyTsya1ax1eWzcPgc8k.jpg",
+      "https://image.tmdb.org/t/p/w500/9o9ITSmTuI3Lof4ayV1dQUEez4k.jpg",
+      "https://image.tmdb.org/t/p/w500/dF5NVa98q5yEtXxepLXN8HKXvDx.jpg",
+      "https://image.tmdb.org/t/p/w500/dSbLV9yMFpr7r0RynHirRjR1lKA.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796023769265,
     "title": "Frequency of Fear (2026)",
     "category": "Hollywood, Drama, Thriller",
