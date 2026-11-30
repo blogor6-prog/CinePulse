@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796044177615,
+    "time": "30/11/2026, 19:09:37",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Rage of Stars (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796044147612,
     "time": "30/11/2026, 19:09:07",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Ladies First (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796025496902,
-    "time": "30/11/2026, 13:58:16",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Tuner (2026)",
     "details": "Published"
   }
 ]
