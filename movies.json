@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796025665147,
+    "title": "Man Across The Street (2026)",
+    "category": "Hollywood, Thriller, Horror",
+    "rating": "2.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/jzfBudCt3EhcHVMFoHzh8CRLCas.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Man.Across.The.Street.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Amenah, Ryan Milord, Nicole Gustavsson, alexa adler, Chase Roback, JC Murray",
+    "trailer": "https://www.youtube.com/watch?v=ruFl-yoVmqY",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-23",
+    "genre": "Thriller, Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/zOx1u5WZ7BcEPY5eA06lesXDGih.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025629345,
     "title": "I Didn't Do It (2026)",
     "category": "Hollywood, Thriller",
