@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025592032,
+    "time": "30/11/2026, 13:59:52",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Saccharine (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025561106,
     "time": "30/11/2026, 13:59:21",
     "admin": "Main Admin",
