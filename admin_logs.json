@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025247905,
+    "time": "30/11/2026, 13:54:07",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Mandalorian and Grogu (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025209365,
     "time": "30/11/2026, 13:53:29",
     "admin": "Main Admin",
