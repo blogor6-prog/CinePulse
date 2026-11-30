@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796026150932,
+    "time": "30/11/2026, 14:09:10",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Addicted to Change (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796026119497,
     "time": "30/11/2026, 14:08:39",
     "admin": "Main Admin",
