@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796040672982,
+    "title": "The Magnificent Mendez (2026)",
+    "category": "Hollywood, Drama",
+    "rating": "8.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/dYCaa2MI7Z2EShKjWZA2hlLTPXS.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Magnificent.Mendez.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "1080p",
+    "episodes": "",
+    "cast": "Christopher Diaz, Daniel Nunez, Edelweiss Saz, René Lavan, Maritsa Campos, Diana Garle",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-04-10",
+    "genre": "Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/6ONOuLDZNbfPl1Hdlg9H5P2FWll.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040645555,
     "title": "Black Box (2026)",
     "category": "Hollywood, Horror, Thriller",
