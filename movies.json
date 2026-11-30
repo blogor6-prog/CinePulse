@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796024898090,
+    "title": "Ali G: Who Iz I? (2026)",
+    "category": "Hollywood, Comedy",
+    "rating": "5.6",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Ali.G.Who.Iz.I.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Sacha Baron Cohen, Morgana Robinson, Alpha Miknas, Clive Russell, A$AP Rocky, Rihanna",
+    "trailer": "https://www.youtube.com/watch?v=pV32AcPa-iA",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-10-22",
+    "genre": "Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/h7gas4rrcaSitLgF2ODry3Wz9KZ.jpg",
+      "https://image.tmdb.org/t/p/w500/hJcGJLi34zE4RhzsiDR6f7pw50K.jpg",
+      "https://image.tmdb.org/t/p/w500/p107jRmoulTP8mLlLIrUOrk6mdM.jpg",
+      "https://image.tmdb.org/t/p/w500/5V3eWbnYwbgnWsRFFYw9EvMhvEn.jpg",
+      "https://image.tmdb.org/t/p/w500/qp8SJuT4E8jOU0yb6L3d1dXMgA0.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796024845891,
     "title": "A Talent for Murder (2026)",
     "category": "Hollywood, Thriller, Drama, Crime",
