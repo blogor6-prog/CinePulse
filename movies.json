@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796041748938,
+    "title": "Evil Dead Burn (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Evil.Dead.Burn.2026.1080p.HDTC.Hindi.Line-English.x264-HDHub4u.Ms.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Souheila Yacoub, Tandi Wright, Hunter Doohan, Luciane Buchanan, Erroll Shand, Maude Davey",
+    "trailer": "https://www.youtube.com/watch?v=RddZObTlmA8",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - French",
+    "releaseDate": "2026-07-07",
+    "genre": "Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/o0jkkpcN81QqSl8DMLScBCXyUH9.jpg",
+      "https://image.tmdb.org/t/p/w500/A5Tz6ogGt4VV8NESG9oWVct5bo1.jpg",
+      "https://image.tmdb.org/t/p/w500/biwEwIkjZhMUfXzz59bpeDzwYB6.jpg",
+      "https://image.tmdb.org/t/p/w500/7AfTh8FYWbGCZ8BuBwoaofuvwvB.jpg",
+      "https://image.tmdb.org/t/p/w500/69YpigMTzTGurePS8LxMxc0XM0R.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041712333,
     "title": "Moana (2026)",
     "category": "Hollywood, Family, Fantasy, Comedy, Adventure",
