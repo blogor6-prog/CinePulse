@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796043557051,
+    "time": "30/11/2026, 18:59:17",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Hansel & Gretel's Halloween (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796043528661,
     "time": "30/11/2026, 18:58:48",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Minnie's Midnight Massacre (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796024936769,
-    "time": "30/11/2026, 13:48:56",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Diversa (2026)",
     "details": "Published"
   }
 ]
