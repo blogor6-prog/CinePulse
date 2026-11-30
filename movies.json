@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796041173883,
+    "title": "The Bay (2026)",
+    "category": "Hollywood, Thriller, Horror",
+    "rating": "5.6",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/8QQUI4J2zLv6f96TOjbz9dcg8bc.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Bay.2026.1080p.AMZN.WEB-DL.DDP5.1.H.264-BYNDR.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Francesca Eastwood, Dani Oliveros, Alexander Wraith, Ta'imua, Calan Scherer, Destiny Benner",
+    "trailer": "https://www.youtube.com/watch?v=aqRoxJdq1i4",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-02",
+    "genre": "Thriller, Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/8OQbUnXkEFtTMAakP6dg7bRvvip.jpg",
+      "https://image.tmdb.org/t/p/w500/r5DA2GsbKojdhwk9lXfPsWNU2No.jpg",
+      "https://image.tmdb.org/t/p/w500/1DXOzmLmYIKbXFIN9Xr2g6JabJb.jpg",
+      "https://image.tmdb.org/t/p/w500/mdUZNLaNPu7oZKXCT4gvwGwbixP.jpg",
+      "https://image.tmdb.org/t/p/w500/slXvYlTVUtiW617lUcBQwBfASbk.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041144574,
     "title": "Young Washington (2026)",
     "category": "Hollywood, History, War, Drama",
