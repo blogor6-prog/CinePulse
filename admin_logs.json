@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796042112343,
+    "time": "30/11/2026, 18:35:12",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Kill Trip (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796042058342,
     "time": "30/11/2026, 18:34:18",
     "admin": "Main Admin",
