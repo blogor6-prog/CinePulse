@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796023773187,
+    "time": "30/11/2026, 13:29:33",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Frequency of Fear (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796023724145,
     "time": "30/11/2026, 13:28:44",
     "admin": "Main Admin",
