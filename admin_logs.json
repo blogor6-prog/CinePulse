@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041299049,
+    "time": "30/11/2026, 18:21:39",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "A Perfect Copy (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041272880,
     "time": "30/11/2026, 18:21:12",
     "admin": "Main Admin",
