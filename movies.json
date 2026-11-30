@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796042418493,
+    "title": "Late Runner (2026)",
+    "category": "Hollywood, Thriller",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/uo1Ml11rkRTfSKBN7ROVNjfXK7I.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Late.Runner.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Patryk Leo, Andy Carr, Ahmed Abdulla, Lauren Ash, Tony Bligh",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-19",
+    "genre": "Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/yg2isQx4ak85wqQbTIMgStLH9kB.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796042187765,
     "title": "Tropical Parasite (2026)",
     "category": "Hollywood, Horror, Fantasy, Adventure, Thriller",
