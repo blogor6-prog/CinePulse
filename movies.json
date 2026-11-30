@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796040148341,
+    "title": "Stepfather (2026)",
+    "category": "Hollywood, Drama, Thriller",
+    "rating": "5.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/71VH6ZNAKioFSSvGEmVwk3Egnto.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Stepfather.2026.720p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Taye Diggs, Tamar Braxton, Kalani Jules, Jessica Jarrell, Janeline Hayes, Dante Brown",
+    "trailer": "https://www.youtube.com/watch?v=uyxFZDsDeZo",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-19",
+    "genre": "Drama, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/vFC87TKPZwPR7E7a8gkrYLSBkVR.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040114355,
     "title": "Pickleball (2026)",
     "category": "Hollywood, Comedy, Family",
