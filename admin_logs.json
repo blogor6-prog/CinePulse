@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796040428723,
+    "time": "30/11/2026, 18:07:08",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "I Love Boosters (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796040399027,
     "time": "30/11/2026, 18:06:39",
     "admin": "Main Admin",
