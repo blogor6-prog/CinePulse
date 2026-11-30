@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796044147612,
+    "time": "30/11/2026, 19:09:07",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Teenage Sex and Death at Camp Miasma (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796044108802,
     "time": "30/11/2026, 19:08:28",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Tuner (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796025453448,
-    "time": "30/11/2026, 13:57:33",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Finding Emily (2026)",
     "details": "Published"
   }
 ]
