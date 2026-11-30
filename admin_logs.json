@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796042662139,
+    "time": "30/11/2026, 18:44:22",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "72 HOURS (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796042631471,
     "time": "30/11/2026, 18:43:51",
     "admin": "Main Admin",
