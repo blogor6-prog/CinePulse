@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796026218092,
+    "title": "Hungry (2026)",
+    "category": "Hollywood, Horror, Thriller",
+    "rating": "6.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/4uNhvGxBDiO0mU5UhxuXBsJwKF3.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Hungry.2026.1080p.WEBRip.x265.10bit.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Madison Davenport, Tracey Bonner, Joaquim de Almeida, Michel Curiel, Samantha Coughlan, Olivia Bernstone",
+    "trailer": "https://www.youtube.com/watch?v=aHZrv6CSTuA",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Spanish",
+    "releaseDate": "2026-06-03",
+    "genre": "Horror, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/ikyzq678qnHtRY8ZiQJzK4hiOyW.jpg",
+      "https://image.tmdb.org/t/p/w500/rH0quYUAU9E0nKU299AXqPRRAko.jpg",
+      "https://image.tmdb.org/t/p/w500/kq2mhAyYmVliBdGcj74m4J4npCB.jpg",
+      "https://image.tmdb.org/t/p/w500/kQxEfEpxCCgQLsAieO2iAety6M0.jpg",
+      "https://image.tmdb.org/t/p/w500/sUfwD6yMR740c2xvYopzv6JqOL3.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796026182898,
     "title": "Mother's Pride (2026)",
     "category": "Hollywood, Comedy, Drama",
