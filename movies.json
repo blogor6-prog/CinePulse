@@ -1,5 +1,38 @@
 [
   {
+    "id": 1796025818235,
+    "title": "Play or Get Played (2026)",
+    "category": "Hollywood, Drama",
+    "rating": "10.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/8l0zvEwJpMhmHZbHgN7jkKXFSom.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Play.Or.Get.Played.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Nadia Calhoun, Monae Champion, Shelby Leigh, Mike Jeffers, Jacole Mitchell, Robert 'Que' Jackson",
+    "trailer": "https://www.youtube.com/watch?v=BbuzmkvD2ag",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-26",
+    "genre": "Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/g1GOCDLe4GEFKgHbHsw9xy6KOIh.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025788483,
     "title": "Shocktopus (2026)",
     "category": "Hollywood, Horror",
