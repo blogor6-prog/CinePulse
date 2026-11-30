@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796042737358,
+    "time": "30/11/2026, 18:45:37",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Bad Counselors (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796042707967,
     "time": "30/11/2026, 18:45:07",
     "admin": "Main Admin",
