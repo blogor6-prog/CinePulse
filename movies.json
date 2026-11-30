@@ -1,5 +1,40 @@
 [
   {
+    "id": 1796025885467,
+    "title": "Chum (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "4.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/uJOW6pWxJ0i5sji9VXRR6Y1wXyE.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Chum.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Alice Eve, Eric Michael Cole, Jim Klock, Elle Haymond, Sarah Siadat, Johnny Gaffney",
+    "trailer": "https://www.youtube.com/watch?v=oZWDFelquX4",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-27",
+    "genre": "Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/6kheApG5qPsKbiKDxsGpOb6i6i6.jpg",
+      "https://image.tmdb.org/t/p/w500/9eTSeirRyYZOo0Xgr3agBUZAV5W.jpg",
+      "https://image.tmdb.org/t/p/w500/aDC3OlSChCMEPnlLFnEc3N7eWvp.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025850186,
     "title": "Backrooms (2026)",
     "category": "Hollywood, Horror, Mystery, Science Fiction",
