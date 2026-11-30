@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796027745502,
+    "time": "30/11/2026, 14:35:45",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Disclosure Day (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796027703621,
     "time": "30/11/2026, 14:35:03",
     "admin": "Main Admin",
