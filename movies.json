@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796042914018,
+    "title": "Motor City (2026)",
+    "category": "Hollywood, Action, Thriller, Crime, Drama",
+    "rating": "6.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": true,
+    "image": "https://image.tmdb.org/t/p/w500/rKws4iqKhrzWHVLHnwtMnCpEHhF.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/Motor.City.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Alan Ritchson, Ben Foster, Pablo Schreiber, Lionel Boyce, Amar Chadha-Patel, Ben McKenzie",
+    "trailer": "https://www.youtube.com/watch?v=t6RklhKu9os",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-23",
+    "genre": "Action, Thriller, Crime, Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/l7asYmqOad01F2u0oCMM8nQjoEP.jpg",
+      "https://image.tmdb.org/t/p/w500/7BQqvupn5LsUp6DXQXdYcUzSxX2.jpg",
+      "https://image.tmdb.org/t/p/w500/cYEu96qXUFilbHPw7yP3qi0SQle.jpg",
+      "https://image.tmdb.org/t/p/w500/qTBkcxghI5QJ258MePuE0C5fjBd.jpg",
+      "https://image.tmdb.org/t/p/w500/4klrlo6mJjUQbT8f2R7fOIHAU0L.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796042872797,
     "title": "Her Private Hell (2026)",
     "category": "Hollywood, Horror, Thriller, Science Fiction",
