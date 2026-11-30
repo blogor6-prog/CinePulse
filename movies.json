@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796040897204,
+    "title": "The Sheriff (2026)",
+    "category": "Hollywood, Crime, Action",
+    "rating": "6.8",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/pba15JjYAoyuFIM6kkZ7qE6oqG2.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Sheriff.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Michael Edwards, Henning Baum, Tom Berenger, Mark Dacascos, Jim Meskimen, Sol Rodriguez",
+    "trailer": "https://www.youtube.com/watch?v=mV0iBdK09Dk",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-04-02",
+    "genre": "Crime, Action",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/jrYEcctu1rUa5OhRuGc3ooU7uSO.jpg",
+      "https://image.tmdb.org/t/p/w500/aO2sAseJsOs7Z6mfMlOZE5tlopf.jpg",
+      "https://image.tmdb.org/t/p/w500/2dYEJYhQLGon4q1WMPikNS0LkxZ.jpg",
+      "https://image.tmdb.org/t/p/w500/jvQ3udIkuHMIs1YK4DlXIfNPIzM.jpg",
+      "https://image.tmdb.org/t/p/w500/kWwi6dfEvzVSuvIGfJD5VbL7Bly.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040859169,
     "title": "The Mephistophiliac (2026)",
     "category": "Hollywood, Horror, Thriller",
