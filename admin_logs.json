@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796044108802,
+    "time": "30/11/2026, 19:08:28",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Super Troopers 3 (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796044073471,
     "time": "30/11/2026, 19:07:53",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Finding Emily (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796025418260,
-    "time": "30/11/2026, 13:56:58",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Under Suspicion: Kate McCann (2026)",
     "details": "Published"
   }
 ]
