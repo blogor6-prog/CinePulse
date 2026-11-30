@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041878196,
+    "time": "30/11/2026, 18:31:18",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Odyssey (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041844354,
     "time": "30/11/2026, 18:30:44",
     "admin": "Main Admin",
