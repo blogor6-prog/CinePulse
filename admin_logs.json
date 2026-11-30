@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796026848893,
+    "time": "30/11/2026, 14:20:48",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Madfabulous (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796026809569,
     "time": "30/11/2026, 14:20:09",
     "admin": "Main Admin",
