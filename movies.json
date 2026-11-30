@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796040210409,
+    "title": "Carolina Caroline (2026)",
+    "category": "Hollywood, Crime, Drama, Romance, Thriller",
+    "rating": "6.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/9Jkylw7Y5NQyi7C8IwXLBvVSrH2.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/Carolina.Caroline.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Samara Weaving, Kyle Gallner, Kyra Sedgwick, Jon Gries, Tommy G. Kendrick, P.J. Sosko",
+    "trailer": "https://www.youtube.com/watch?v=fNdC6SJ-TxY",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-05",
+    "genre": "Crime, Drama, Romance, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/5dE3rixgMUTXOQLuO3zya4zSFav.jpg",
+      "https://image.tmdb.org/t/p/w500/i8bC5TE8qAwnKwNKRBQ74W610P5.jpg",
+      "https://image.tmdb.org/t/p/w500/358xw10ATxrpGaMMCLRlnJ8PSQz.jpg",
+      "https://image.tmdb.org/t/p/w500/i0TvJYikQg2SWHnnTKR8Vkr837e.jpg",
+      "https://image.tmdb.org/t/p/w500/hFtgKbzKzj03o22pU0VYE2GBoVa.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040182319,
     "title": "Citizen Vigilante (2026)",
     "category": "Hollywood, Crime, Action",
