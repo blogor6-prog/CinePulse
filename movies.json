@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025953467,
+    "title": "The Breadwinner (2026)",
+    "category": "Hollywood, Comedy",
+    "rating": "7.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/4apG9Xk6HQvV48JKEjSUeiebju7.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Breadwinner.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Nate Bargatze, Mandy Moore, Colin Jost, Zach Cherry, Martin Herlihy, Kumail Nanjiani",
+    "trailer": "https://www.youtube.com/watch?v=m76VzoDfQWQ",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-29",
+    "genre": "Comedy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/fr7qqRnV6Iw0ZewavsAvO1SNinZ.jpg",
+      "https://image.tmdb.org/t/p/w500/dgqBcgTzaUiSLvKJPDF9AbdFEMO.jpg",
+      "https://image.tmdb.org/t/p/w500/jQ89PbSNQ1mcd4YZiaLsiIaflFM.jpg",
+      "https://image.tmdb.org/t/p/w500/jelsrPGIPjXMWdV94LdB8bBu4B9.jpg",
+      "https://image.tmdb.org/t/p/w500/cnb3Tqk28JN5S4iXd3AmnarPLxK.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025921612,
     "title": "Sold to Death (2026)",
     "category": "Hollywood, Thriller",
