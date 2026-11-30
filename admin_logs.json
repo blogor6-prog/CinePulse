@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796043329540,
+    "time": "30/11/2026, 18:55:29",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Devil's Mouth (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796043303325,
     "time": "30/11/2026, 18:55:03",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "A Possession in Lincoln County (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796024691625,
-    "time": "30/11/2026, 13:44:51",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "The Lost Ones (2026)",
     "details": "Published"
   }
 ]
