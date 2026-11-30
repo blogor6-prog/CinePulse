@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025530475,
+    "title": "Ladies First (2026)",
+    "category": "Hollywood, Comedy, Fantasy",
+    "rating": "5.9",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/kjR56Yv17pbjTVBTMjqepvcus4f.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Ladies.First.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Sacha Baron Cohen, Rosamund Pike, Tom Davis, Emily Mortimer, Weruche Opia, Charles Dance",
+    "trailer": "https://www.youtube.com/watch?v=yeetI2DfbaE",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-05-21",
+    "genre": "Comedy, Fantasy",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/z1hekwU7a7FUP6XvqDwJjxAbrXJ.jpg",
+      "https://image.tmdb.org/t/p/w500/mssD1KperqkzJpMQGiPXqyiblPO.jpg",
+      "https://image.tmdb.org/t/p/w500/bOy625BjpCskOWnx3tD09MsKVCb.jpg",
+      "https://image.tmdb.org/t/p/w500/i5V4GcX4G8jEbhAlEctYExyo3Qr.jpg",
+      "https://image.tmdb.org/t/p/w500/274ej6yVnwpwfoejIvQLnN2y3jk.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025495427,
     "title": "Tuner (2026)",
     "category": "Hollywood, Crime, Romance, Music",
