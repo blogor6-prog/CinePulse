@@ -3697,24 +3697,40 @@
   },
   {
     "id": 1794998790736,
-    "title": "Enola Holmes 3",
-    "category": "Hollywood",
-    "rating": "",
-    "image": "",
-    "ad1": "",
-    "ad2": "",
-    "links": [],
-    "badge": "1080p",
+    "title": "Enola Holmes 3 (2026)",
+    "category": "Hollywood, Adventure, Crime, Mystery",
+    "rating": "6.6",
+    "sortOrder": null,
+    "trendingOrder": null,
     "pinned": false,
     "trending": false,
-    "sortOrder": null,
+    "image": "https://image.tmdb.org/t/p/w500/7kRYHH9H9PjBFwz1FprbHB2AAjI.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Enola.Holmes.3.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
     "episodes": "",
-    "cast": "",
-    "trailer": "",
+    "cast": "Millie Bobby Brown, Henry Cavill, Helena Bonham Carter, Louis Partridge, Himesh Patel, Sharon Duncan-Brewster",
+    "trailer": "https://www.youtube.com/watch?v=n_pEJjq-9xQ",
+    "bgVideo": "",
     "watchUrl": "",
-    "language": "",
-    "releaseDate": "",
-    "genre": ""
+    "language": "English - Maltese",
+    "releaseDate": "2026-06-30",
+    "genre": "Adventure, Crime, Mystery",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/jLuGZc84MvPYCQomQg9DI72mstt.jpg",
+      "https://image.tmdb.org/t/p/w500/yNcfMiULkoh1h2yyNKFm4T9FvRM.jpg",
+      "https://image.tmdb.org/t/p/w500/AsaeoBF2xIXnSwQ1oT4rbhthozv.jpg",
+      "https://image.tmdb.org/t/p/w500/rA0L7b7WZ0Ql25UJAhNicEll1cv.jpg",
+      "https://image.tmdb.org/t/p/w500/gDj14lO20FV1luWRHxV8MrHgQvz.jpg"
+    ],
+    "draft": false
   },
   {
     "id": 1794998790735,
