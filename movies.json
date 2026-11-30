@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796041241680,
+    "title": "Summer's Last Resort (2026)",
+    "category": "Hollywood, Comedy, Romance",
+    "rating": "6.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/t70Jano5laAybW9EDJAYWT4tnxL.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Summers.Last.Resort.2026.720p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Violet McGraw, Jerry O'Connell, Sophia Bush, Dawian van der Westhuizen, Clara Alexandrova, Tim Rozon",
+    "trailer": "https://www.youtube.com/watch?v=emN2GUALYbE",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-03",
+    "genre": "Comedy, Romance",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/7iMZWD9ecKLAKpi71zR3impjHxr.jpg",
+      "https://image.tmdb.org/t/p/w500/wVC1AxX1HzXrTH3vfVeb0LxUblC.jpg",
+      "https://image.tmdb.org/t/p/w500/xbqBVAHqok5OBVJQdcVfQUc7yQ6.jpg",
+      "https://image.tmdb.org/t/p/w500/pcLb9DwasVxRmhdOZK3rdAzZzLV.jpg",
+      "https://image.tmdb.org/t/p/w500/mkro8TvJYhWuqYVkYQfCjN5DlS.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041211792,
     "title": "Star One (2026)",
     "category": "Hollywood, Science Fiction, Action",
