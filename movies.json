@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796028021830,
+    "title": "Badland Rising (2026)",
+    "category": "Hollywood, Action, Crime",
+    "rating": "6.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/u7rRl06V3320RSeBcircpaeePnr.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/Badland.Rising.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Nathan Phillips, Robert Rabiah, Jeremy Lindsay Taylor, Aaron Glenane, Hannah Levien, Jake Ryan",
+    "trailer": "https://www.youtube.com/watch?v=k2dnYp7Ht3o",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-04",
+    "genre": "Action, Crime",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/kcw0kaZiGCu9RhroFlnjA1g04Yz.jpg",
+      "https://image.tmdb.org/t/p/w500/aF7Rs7fLxrD5i5c9Pce4jPVOWaE.jpg",
+      "https://image.tmdb.org/t/p/w500/emRbv6Iva4zr8InxJgW5GlxQGF3.jpg",
+      "https://image.tmdb.org/t/p/w500/yHF45rfHPP3nko8d7zY765TSjer.jpg",
+      "https://image.tmdb.org/t/p/w500/b6WMAWpPt0quPjlfbibHMMVY04o.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796027996993,
     "title": "Stop! That! Train! (2026)",
     "category": "Hollywood, Action, Comedy",
