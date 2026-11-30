@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796041712333,
+    "title": "Moana (2026)",
+    "category": "Hollywood, Family, Fantasy, Comedy, Adventure",
+    "rating": "7.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/gaet1xQ2nxrG0V1Ep9T20ZMNEIC.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Moana.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Catherine Lagaʻaia, Dwayne Johnson, Rena Owen, John Tui, Frankie Adams, Jemaine Clement",
+    "trailer": "https://www.youtube.com/watch?v=EEz5xbzYPKI",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-08",
+    "genre": "Family, Fantasy, Comedy, Adventure",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/c6BPbkO5Npt1OdwttAxCFo06wtH.jpg",
+      "https://image.tmdb.org/t/p/w500/dmwb15BCkqjoXA9dXIsoY2Hn10F.jpg",
+      "https://image.tmdb.org/t/p/w500/76WFQTmh4gsqYpWTejxuEu5Iu69.jpg",
+      "https://image.tmdb.org/t/p/w500/7yFEkMbjCu9b1RxjZgdzxjiYeGV.jpg",
+      "https://image.tmdb.org/t/p/w500/1Qf5ClZJpmEPJgBqBB03UvCVXzO.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041664635,
     "title": "The Outer Threat (2026)",
     "category": "Hollywood, Science Fiction, Thriller",
