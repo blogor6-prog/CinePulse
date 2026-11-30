@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796040487419,
+    "time": "30/11/2026, 18:08:07",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Horrorcane (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796040458347,
     "time": "30/11/2026, 18:07:38",
     "admin": "Main Admin",
