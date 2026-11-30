@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796041270914,
+    "title": "Man of War (2026)",
+    "category": "Hollywood, Action, Thriller, War",
+    "rating": "6.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/vt0RqHlqfUzeiBEVQvp43yY2076.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Man.Of.War.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "LaMonica Garrett, Andrew Howard, Linds Edwards, Rosmary Yaneva, Daniel Bernhardt, Jason Patric",
+    "trailer": "https://www.youtube.com/watch?v=q0_t2HOsDsY",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Bulgarian - Russian",
+    "releaseDate": "2026-07-03",
+    "genre": "Action, Thriller, War",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/jEvff0AJue5DtzNd2rvFDgSNVuH.jpg",
+      "https://image.tmdb.org/t/p/w500/kMrkqfjuPR4FlfaScrNNYuOEGHa.jpg",
+      "https://image.tmdb.org/t/p/w500/gl5cBWBvBf4CBxkk9Aby0r6eVex.jpg",
+      "https://image.tmdb.org/t/p/w500/1neU4ActttOH7V3HGz2qKWj7FcK.jpg",
+      "https://image.tmdb.org/t/p/w500/kcVboQY6pLwsqFek0906MW8Q71c.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041241680,
     "title": "Summer's Last Resort (2026)",
     "category": "Hollywood, Comedy, Romance",
