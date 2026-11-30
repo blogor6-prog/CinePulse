@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796040616954,
+    "time": "30/11/2026, 18:10:16",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Invite (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796040585411,
     "time": "30/11/2026, 18:09:45",
     "admin": "Main Admin",
