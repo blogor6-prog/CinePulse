@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796028050088,
+    "time": "30/11/2026, 14:40:50",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Night of Blood (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796028023571,
     "time": "30/11/2026, 14:40:23",
     "admin": "Main Admin",
