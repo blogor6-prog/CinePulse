@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796040645555,
+    "title": "Black Box (2026)",
+    "category": "Hollywood, Horror, Thriller",
+    "rating": "5.9",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/x6dsUKxz8O5rD3lzayJgvFpW58s.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Black.Box.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Tom Brittney, Holly White, Betsy Blue-English, Dane Whyte O'Hara, Kaja Chan, Georgina Leonidas",
+    "trailer": "https://www.youtube.com/watch?v=y-nf8hUFd98",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-25",
+    "genre": "Horror, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/ce0RjYfcgzQeiT3PjaARWv5PVQO.jpg",
+      "https://image.tmdb.org/t/p/w500/5Af8qDOesFEspcnsjIRUDwQZaYQ.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040615181,
     "title": "The Invite (2026)",
     "category": "Hollywood, Comedy, Drama, Romance",
