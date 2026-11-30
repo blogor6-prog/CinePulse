@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796024899602,
+    "time": "30/11/2026, 13:48:19",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Ali G: Who Iz I? (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796024847278,
     "time": "30/11/2026, 13:47:27",
     "admin": "Main Admin",
