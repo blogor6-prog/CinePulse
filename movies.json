@@ -1,5 +1,41 @@
 [
   {
+    "id": 1796026182898,
+    "title": "Mother's Pride (2026)",
+    "category": "Hollywood, Comedy, Drama",
+    "rating": "6.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/fg3o1a8Tl532lbuF9zkY4S8VBL5.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Mothers.Pride.2026.1080p.BluRay.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Jonno Davies, James Buckley, Martin Clunes, Mark Addy, Gabriella Wilde, Luke Treadaway",
+    "trailer": "https://www.youtube.com/watch?v=NyDJXrMhwSI",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-03-06",
+    "genre": "Comedy, Drama",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/btcpMbFB6PWiqDz0HlRH9kSGas.jpg",
+      "https://image.tmdb.org/t/p/w500/nHyRDoHMosh6UOCD4xOJail948z.jpg",
+      "https://image.tmdb.org/t/p/w500/28GFtEcgF3Fo5quttsSPLnN36DD.jpg",
+      "https://image.tmdb.org/t/p/w500/anJgAk7tfb6EeO2qoFckk7FMobS.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796026149318,
     "title": "Addicted to Change (2026)",
     "category": "Hollywood, Action, Drama, Science Fiction",
