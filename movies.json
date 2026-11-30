@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796044248292,
+    "title": "The Last House (2026)",
+    "category": "Hollywood, Horror, Science Fiction",
+    "rating": "6.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/wVvLthGKtnBVq1Cov86h8iB1SeQ.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Last.House.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Greta Lee, Wagner Moura, Riley Chung, Noah Alexander Sosnowski, Emma Ho, Gabriel Barbosa",
+    "trailer": "https://www.youtube.com/watch?v=MLxgaz2Zp1k",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-06",
+    "genre": "Horror, Science Fiction",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/1RhfevWmWCVHtEqxWBEjPOC5KG1.jpg",
+      "https://image.tmdb.org/t/p/w500/2mPmccLg8QCD4ZF6v8kSsUijPPW.jpg",
+      "https://image.tmdb.org/t/p/w500/wlz7wSGNMtW3dUI6QyUv67fT1LT.jpg",
+      "https://image.tmdb.org/t/p/w500/A2SsNDtRcz3qNhFoNNrbomTesBx.jpg",
+      "https://image.tmdb.org/t/p/w500/59XYxDTtdhbvNDLo0Ou0jsjhwEy.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796044175818,
     "title": "Rage of Stars (2026)",
     "category": "Hollywood, Action, Science Fiction, Thriller",
