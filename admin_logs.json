@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025923529,
+    "time": "30/11/2026, 14:05:23",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Sold to Death (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025887254,
     "time": "30/11/2026, 14:04:47",
     "admin": "Main Admin",
