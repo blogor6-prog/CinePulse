@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796042765013,
+    "time": "30/11/2026, 18:46:05",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Pinocchio: Unstrung (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796042737358,
     "time": "30/11/2026, 18:45:37",
     "admin": "Main Admin",
