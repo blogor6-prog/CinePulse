@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796024652325,
+    "title": "Model Citizen (2026)",
+    "category": "Hollywood, Crime, Science Fiction, Thriller",
+    "rating": "6.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/7SE0LBwgqiqZzkm9gKVbBAbcNQL.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Model.Citizen.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Aaron Eckhart, Emmanuelle Chriqui, Paul Braunstein, David Hewlett, Sebastian Pigott, Zion Forrest Lee",
+    "trailer": "https://www.youtube.com/watch?v=VczwWXoMKL0",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-11-03",
+    "genre": "Crime, Science Fiction, Thriller",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/mC5Y5jmodmTp7T7eyQ8tTBnQRg5.jpg",
+      "https://image.tmdb.org/t/p/w500/5MBdRdiGv3AKzZDGbni88xc6JFi.jpg",
+      "https://image.tmdb.org/t/p/w500/pKAQWMGnbGBLgYLI6fKmCBojegC.jpg",
+      "https://image.tmdb.org/t/p/w500/sEDKhpXWr4H3heS1knFOebYzI1e.jpg",
+      "https://image.tmdb.org/t/p/w500/cpmLEJNB0onzxooQcbqmrTXA94r.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796024618583,
     "title": "The Last Temptation of Becky (2026)",
     "category": "Hollywood, Action, Horror, Thriller",
