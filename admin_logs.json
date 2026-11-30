@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796027874840,
+    "time": "30/11/2026, 14:37:54",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "A Sense of Dread (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796027812684,
     "time": "30/11/2026, 14:36:52",
     "admin": "Main Admin",
