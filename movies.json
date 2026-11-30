@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796040583121,
+    "title": "Death on the Brandywine (2026)",
+    "category": "Hollywood, Mystery",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/5MSmyVAIsPAadBmxpw4XdXKH4jK.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Death.On.The.Brandywine.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Satomi Hofmann, Shanley Caswell, Jay Huguley, Tuc Watkins, Rena Sofer, Guy Nardulli",
+    "trailer": "https://www.youtube.com/watch?v=A6Xfs4f-N40",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-06-25",
+    "genre": "Mystery",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/rsYpvrgLrC3P4StAl9SEpnpsOmL.jpg",
+      "https://image.tmdb.org/t/p/w500/vH05OCD1lb5f4FBktYRtSpJzrZ0.jpg",
+      "https://image.tmdb.org/t/p/w500/2BujKIYrwSUA24DdH8tDRAfKzFI.jpg",
+      "https://image.tmdb.org/t/p/w500/olQlmQ02tOezRvyx7Ox7uUn1kPd.jpg",
+      "https://image.tmdb.org/t/p/w500/yI6Q6ORFfQ8SG2oMDfiqEHWq877.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796040552970,
     "title": "Supergirl (2026)",
     "category": "Hollywood, Action, Adventure, Science Fiction",
