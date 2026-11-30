@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796041364442,
+    "title": "The Leaching (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "5.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/8xdLmP9ksISVyNg0kKUlI3DWtQg.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Leaching.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Reese Parish, DeVaughn Loman, Sandon Sylva, Noah Keckler, Chloe Rodriques, Dylan Obrochta",
+    "trailer": "https://www.youtube.com/watch?v=mXIQeadgKgo",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-07-07",
+    "genre": "Horror",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/sH85TD7mzEErRQhbodSP1hBkMdw.jpg",
+      "https://image.tmdb.org/t/p/w500/t9afTcZSFh4uYy6davoJ1WmtyIm.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796041297071,
     "title": "A Perfect Copy (2026)",
     "category": "Hollywood, Science Fiction, Comedy, Romance",
