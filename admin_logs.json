@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796026119497,
+    "time": "30/11/2026, 14:08:39",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Welcome to Borovia (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796026082940,
     "time": "30/11/2026, 14:08:02",
     "admin": "Main Admin",
