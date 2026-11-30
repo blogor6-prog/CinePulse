@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796025760583,
+    "time": "30/11/2026, 14:02:40",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Tom Clancy's Jack Ryan: Ghost War (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796025727614,
     "time": "30/11/2026, 14:02:07",
     "admin": "Main Admin",
