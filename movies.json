@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796042762932,
+    "title": "Pinocchio: Unstrung (2026)",
+    "category": "Hollywood, Horror, Fantasy, Mystery",
+    "rating": "6.3",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/hJNdizFlxOW89edX3Rzr6OliSFI.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Pinocchio.Unstrung.2026.1080p.BluRay.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Jude Evan Lloyd, Cameron Bell, Richard Brake, Jessica Balmer, Jack Art Gray, Robert Englund",
+    "trailer": "https://www.youtube.com/watch?v=_VHIU9dIAWQ",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Ukrainian",
+    "releaseDate": "2026-07-22",
+    "genre": "Horror, Fantasy, Mystery",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/7RsPdXLDNugDIlwXPVeeprNfMx.jpg",
+      "https://image.tmdb.org/t/p/w500/awIkLd5NFhACTVhzIEBvnfhQyWd.jpg",
+      "https://image.tmdb.org/t/p/w500/rA6V65bqKUmlkeJUD2ceKSKm7iY.jpg",
+      "https://image.tmdb.org/t/p/w500/6mCegVGK4pczTjojTUodmMhDAvb.jpg",
+      "https://image.tmdb.org/t/p/w500/9i7V86WS5D5mPn6jtDzAo6uA20p.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796042735257,
     "title": "Bad Counselors (2026)",
     "category": "Hollywood, Comedy",
