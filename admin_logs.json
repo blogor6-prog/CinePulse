@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796041666764,
+    "time": "30/11/2026, 18:27:46",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Outer Threat (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796041633379,
     "time": "30/11/2026, 18:27:13",
     "admin": "Main Admin",
