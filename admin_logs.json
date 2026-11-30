@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796024620015,
+    "time": "30/11/2026, 13:43:40",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Last Temptation of Becky (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796024179503,
     "time": "30/11/2026, 13:36:19",
     "admin": "Main Admin",
