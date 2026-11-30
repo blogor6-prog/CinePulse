@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796025725829,
+    "title": "Pressure (2026)",
+    "category": "Hollywood, Thriller, History, War",
+    "rating": "7.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/gFjEggtrejCN79r6SXRjM269OtG.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Pressure.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Andrew Scott, Brendan Fraser, Kerry Condon, Chris Messina, Damian Lewis, Tamsin Topolski",
+    "trailer": "https://www.youtube.com/watch?v=jjdOSchcobk",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - German",
+    "releaseDate": "2026-05-28",
+    "genre": "Thriller, History, War",
+    "addedDate": "2026-11-30",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+      "https://image.tmdb.org/t/p/w500/e7LV0eqqh9jEcLW1bI56lzn70zb.jpg",
+      "https://image.tmdb.org/t/p/w500/t0FnZbl47k4m638wBj7zVkPtwjk.jpg",
+      "https://image.tmdb.org/t/p/w500/nrcOGq5cmRNFGZ6JbPvfGr0G6wR.jpg",
+      "https://image.tmdb.org/t/p/w500/q7ZgPZIqSYm3UlrdCldkYzjGOCI.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796025693831,
     "title": "Achilles Returns (2026)",
     "category": "Hollywood, Fantasy, Action, Romance",
