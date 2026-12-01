@@ -6974,5 +6974,38 @@
       "https://image.tmdb.org/t/p/w500/6yVZPdk4rWa9Kqn7c4fDY0s0BlB.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796102121494,
+    "title": "The Ghost and The Gun (2026)",
+    "category": "Hollywood, Action, Drama, History, War",
+    "rating": "3.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/z8ibQURkeHIO0KZN8GeKvxN7d0v.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Ghost.And.The.Gun.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Hazman Al-Idrus, Asmara Abigail, Fabian Loo, Brett Tutor, Zidan El Hafiz, Lupeng Rasyid",
+    "trailer": "https://www.youtube.com/watch?v=gcztsU9RRb0",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Malay",
+    "releaseDate": "2026-08-28",
+    "genre": "Action, Drama, History, War",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/noDuq333yXzB9TbgIi1Fi7U64nF.jpg"
+    ],
+    "draft": false
   }
 ]
