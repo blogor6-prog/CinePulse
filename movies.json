@@ -7155,5 +7155,40 @@
       "https://image.tmdb.org/t/p/w500/5YmJ8Kp9YShgBGfNSEids08JCwA.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796128910879,
+    "title": "Gaskins: The Hitchhiker Killer (2026)",
+    "category": "Hollywood, Horror, Thriller",
+    "rating": "5.8",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/7hQX3DJlN5aH3mNCR7w84n2t2tr.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Gaskins.The.Hitchhiker.Killer.2026.720p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "",
+    "trailer": "https://www.youtube.com/watch?v=5zSn3Jcsgdo",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-28",
+    "genre": "Horror, Thriller",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/oD24mHAPRb4sPxg2K8CBVoIBqh3.jpg",
+      "https://image.tmdb.org/t/p/w500/aoV6wPpsbwGLfcGwnexa716ST3i.jpg",
+      "https://image.tmdb.org/t/p/w500/ha1AuyjlS6O1o82FvilCvgYwWMM.jpg"
+    ],
+    "draft": false
   }
 ]
