@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796096597189,
+    "time": "01/12/2026, 09:43:17",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Daughter She Left Behind (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796096567799,
     "time": "01/12/2026, 09:42:47",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Hannah Berner: None of My Business (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796026878418,
-    "time": "30/11/2026, 14:21:18",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "The Voices of Our Mother (2026)",
     "details": "Published"
   }
 ]
