@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796128912815,
+    "time": "01/12/2026, 18:41:52",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Gaskins: The Hitchhiker Killer (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796128878838,
     "time": "01/12/2026, 18:41:18",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Never Change! (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796027672093,
-    "time": "30/11/2026, 14:34:32",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Final Diagnosis (2025)",
     "details": "Published"
   }
 ]
