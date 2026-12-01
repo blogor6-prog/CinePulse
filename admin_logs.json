@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796129269893,
+    "time": "01/12/2026, 18:47:49",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Mayday (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796129238514,
     "time": "01/12/2026, 18:47:18",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Leviticus (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796028078201,
-    "time": "30/11/2026, 14:41:18",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "40 Dates and 40 Nights (2026)",
     "details": "Published"
   }
 ]
