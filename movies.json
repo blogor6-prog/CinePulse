@@ -7939,5 +7939,42 @@
       "https://image.tmdb.org/t/p/w500/kDhdAhcYAARP7Ia5Ngq8UstjJMg.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129588789,
+    "title": "Practical Magic 2 (2026)",
+    "category": "Hollywood, Romance, Fantasy, Comedy",
+    "rating": "7.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/ogwQOLbCfncjvBhFb5l0OmQH8KC.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Practical.Magic.2.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Sandra Bullock, Nicole Kidman, Dianne Wiest, Stockard Channing, Joey King, Lee Pace",
+    "trailer": "https://www.youtube.com/watch?v=Ho10_4IX1jE",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-09",
+    "genre": "Romance, Fantasy, Comedy",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/oIglj0Jy9duG4LnrRUpH8n001Pk.jpg",
+      "https://image.tmdb.org/t/p/w500/wE6syT1vv6W24iLGfhR4kQHnIDN.jpg",
+      "https://image.tmdb.org/t/p/w500/67LSrBqOThpQVPttjfAVTaHQ2tR.jpg",
+      "https://image.tmdb.org/t/p/w500/2bkIFTkV1YKyyuY5p21nOjZKSne.jpg",
+      "https://image.tmdb.org/t/p/w500/El1eDxQyZc1ln2TeGxOFlsZVrF.jpg"
+    ],
+    "draft": false
   }
 ]
