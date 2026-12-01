@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796129039784,
+    "time": "01/12/2026, 18:43:59",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Mongoose (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796129010929,
     "time": "01/12/2026, 18:43:30",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "A Sense of Dread (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796027812684,
-    "time": "30/11/2026, 14:36:52",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "By the Throat (2026)",
     "details": "Published"
   }
 ]
