@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796130110651,
+    "time": "01/12/2026, 19:01:50",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Echoes from the Midnight Mansion (2026)",
+    "details": "Published (Saved at Top)"
+  },
+  {
     "id": 1796130078250,
     "time": "01/12/2026, 19:01:18",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Power Ballad (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796040366385,
-    "time": "30/11/2026, 18:06:06",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Backwoods Blood Feud (2026)",
     "details": "Published"
   }
 ]
