@@ -7044,5 +7044,42 @@
       "https://image.tmdb.org/t/p/w500/exGJMnXHFkrEMECkhQhUK862ZPa.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796128808731,
+    "title": "The Sun Never Sets (2026)",
+    "category": "Hollywood, Romance, Drama, Comedy",
+    "rating": "7.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/hpzzGHyVN4nE0GzqoAu12ko6ER3.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/The.Sun.Never.Sets.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Dakota Fanning, Jake Johnson, Cory Michael Smith, Debby Ryan, Brandon Daley, Karley Sciortino",
+    "trailer": "https://www.youtube.com/watch?v=nTIfzXx8nJY",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-28",
+    "genre": "Romance, Drama, Comedy",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/ckDLzhqHG40CoNUwQWrAvzCYRIe.jpg",
+      "https://image.tmdb.org/t/p/w500/i3PVIhJSbufZwzcn9fgMovWVkCi.jpg",
+      "https://image.tmdb.org/t/p/w500/llWxeayQ6R7j01EWzbF8T5tGAKd.jpg",
+      "https://image.tmdb.org/t/p/w500/mYIRTQgdRG0EAfHMezjZIALROSK.jpg",
+      "https://image.tmdb.org/t/p/w500/sadbbocecekA613Ax6vpYuKiXoq.jpg"
+    ],
+    "draft": false
   }
 ]
