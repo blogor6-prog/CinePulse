@@ -7610,5 +7610,42 @@
       "https://image.tmdb.org/t/p/w500/lXTuMnbO2wqi1RLuBK2bxASOFs6.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129293637,
+    "title": "LEGO Star Wars: The Mandalorian (2026)",
+    "category": "Hollywood, Animation, Science Fiction, Adventure, Family, Action",
+    "rating": "6.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/x3HEvYXWOW6WHqsHmg2MUVy3SLm.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/LEGO.Star.Wars.The.Mandalorian.2026.1080p.DSNP.WEB-DL.DDP5.1.H.264-BYNDR.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Gavin Hammon, Amy Sedaris, Bill Burr, David Pasquesi, Katee Sackhoff, Emily Swallow",
+    "trailer": "https://www.youtube.com/watch?v=NEqBkXeEpkk",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-02",
+    "genre": "Animation, Science Fiction, Adventure, Family, Action",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/upecGaCuQOIbSpdz85mrJ395UMg.jpg",
+      "https://image.tmdb.org/t/p/w500/2NvLmBNCw2A6kWAxyq9scebiD7g.jpg",
+      "https://image.tmdb.org/t/p/w500/kFy2IlV6bOCiQuQq1iureZ3iXsD.jpg",
+      "https://image.tmdb.org/t/p/w500/sVatzfUXkmPzPaR6iJIYiwp2TR6.jpg",
+      "https://image.tmdb.org/t/p/w500/exH52wmAWCGYrpkA6HxW43vQZW6.jpg"
+    ],
+    "draft": false
   }
 ]
