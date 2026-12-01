@@ -255,6 +255,7 @@
     .cine-action-grid { display: grid; grid-template-columns: 1fr; gap: 10px; padding: 14px 14px 10px 14px; }
     .cine-btn { padding: 12px; border-radius: 999px; font-size: 13.5px; font-weight: 800; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 6px; border: none; text-decoration: none; }
     .btn-download { background: linear-gradient(135deg, #16a34a, #15803d); color: #fff; box-shadow: 0 4px 16px rgba(22, 163, 74, 0.35); }
+    .how-to-dl-btn { width: 100%; background: linear-gradient(135deg, #2563eb, #0284c7); color: #ffffff; box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35); }
 
     .detail-sponsor-card {
       margin: 6px 14px 4px 14px;
@@ -740,6 +741,10 @@
 
       <div class="quality-options-list" id="qualityContainer" style="display: none;"></div>
 
+      <div id="howToDownloadBtnWrap" style="margin-top: 12px;">
+        <a href="https://streamtape.com/v/9PLXw1ZZOVUBwL/lv_0_20261130212927.mp4" target="_blank" rel="noopener noreferrer" class="cine-btn how-to-dl-btn" onclick="if(typeof openSafeUrl==='function'){openSafeUrl(this.href); return false;}">🎬 How to Download Video? (Watch Tutorial)</a>
+      </div>
+
       <div class="related-parts-wrap" id="relatedPartsSection">
         <div class="related-parts-title">🎞️ All Parts / Franchise Collection</div>
         <div class="related-parts-row" id="relatedPartsRow"></div>
@@ -882,7 +887,7 @@
     let topNoticeClosed = false;
     let topNoticeCycleStarted = false;
 
-    // 4-Step Adsterra + 10-Second Verification Modal State
+    // 4-Step Adsterra + Verification Modal State
     let waitingReturnStep = 0;
     let returnFallbackTimer = null;
     let monetagCountdownTimer = null;
@@ -1974,7 +1979,7 @@
       if (m && img) { img.src = url; m.style.display = 'flex'; }
     }
 
-    // === 4-Step Adsterra + 10-Second 300x250 Banner & Monetag Direct Link Verification ===
+    // === 4-Step Adsterra + Verification Modal & Monetag Direct Link ===
     function clearMonetagAndTimers() {
       clearInterval(stepCountdownTimer);
       clearInterval(monetagCountdownTimer);
@@ -2120,7 +2125,7 @@
         btn.innerText = '⏳ View the ad and return here...';
       }
       if (notice) {
-        notice.innerText = `Step ${stepToRun}/3: Ad opened—return to this page to start the 10-second verification.`;
+        notice.innerText = `Step ${stepToRun}/3: Ad opened—return to this page to start the verification.`;
       }
 
       openSafeUrl(getAdsterraUrlForStep(stepToRun));
@@ -2446,7 +2451,7 @@
           tmdbId: item.id
         });
         closeRequestModal();
-        alert(`✅ Thank you! Your request for "${title} (${rel})" have been sent directly to the admin's email.`);
+        alert(`✅ Thank you! Your request for "${title} (${rel})" has been sent directly to the admin's email.`);
       } catch (e) {
         if (el) {
           const pill = el.querySelector('.req-send-pill');
@@ -2494,45 +2499,56 @@
     fetchMoviesFromGitHub();
   </script>
 
-  <!-- CinePatch Engine Loader -->
+  <!-- CinePatch Engine Loader (Pro Reliable Version) -->
   <script>
-  (async function loadCinePatches() {
-    try {
-      const res = await fetch('cinepatch.json?t=' + Date.now(), { cache: 'no-store' });
-      if (!res.ok) return;
-      const patches = await res.json();
-      if (!Array.isArray(patches)) return;
+  (function() {
+    async function runCinePatches() {
+      try {
+        const res = await fetch('./cinepatch.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return;
+        const patches = await res.json();
+        if (!Array.isArray(patches)) return;
 
-      patches.forEach(p => {
-        if (!p || p.enabled === false) return;
-
-        if (p.css && p.css.trim()) {
-          const st = document.createElement('style');
-          st.setAttribute('data-cinepatch', p.id || '');
-          st.textContent = p.css;
-          document.head.appendChild(st);
-        }
-
-        if (p.html && p.html.trim()) {
-          const target = (p.targetSelector && document.querySelector(p.targetSelector)) || document.body;
-          if (target) {
-            const wrap = document.createElement('div');
-            wrap.setAttribute('data-cinepatch-html', p.id || '');
-            wrap.innerHTML = p.html;
-            target.appendChild(wrap);
-          }
-        }
-
-        if (p.js && p.js.trim()) {
+        patches.forEach(p => {
+          if (!p || p.enabled === false) return;
           try {
-            new Function(p.js)();
-          } catch (err) {
-            console.error('CinePatch JS Error (' + (p.name || '') + '):', err);
+            if (p.css && p.css.trim()) {
+              const st = document.createElement('style');
+              st.setAttribute('data-cinepatch', p.id || '');
+              st.textContent = p.css;
+              document.head.appendChild(st);
+            }
+
+            if (p.html && p.html.trim()) {
+              const sel = p.targetSelector ? p.targetSelector.trim() : '';
+              const target = sel ? document.querySelector(sel) : document.body;
+              if (target) {
+                const wrap = document.createElement('div');
+                wrap.setAttribute('data-cinepatch-html', p.id || '');
+                wrap.innerHTML = p.html;
+                target.appendChild(wrap);
+              }
+            }
+
+            if (p.js && p.js.trim()) {
+              const sc = document.createElement('script');
+              sc.setAttribute('data-cinepatch-js', p.id || '');
+              sc.textContent = p.js;
+              document.body.appendChild(sc);
+            }
+          } catch (patchErr) {
+            console.error('CinePatch Error (' + (p.name || '') + '):', patchErr);
           }
-        }
-      });
-    } catch (e) {}
+        });
+      } catch (e) {}
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', runCinePatches);
+    } else {
+      runCinePatches();
+    }
   })();
   </script>
 </body>
-  </html>
+                                                 </html>
