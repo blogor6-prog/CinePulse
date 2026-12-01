@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796130108632,
+    "title": "Echoes from the Midnight Mansion (2026)",
+    "category": "Hollywood, Mystery, Horror, Thriller",
+    "rating": "7.5",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/wjahP6JHZWnhkkagO74s99Ue2MR.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Echoes.From.The.Midnight.Mansion.2026.1080p.WEBRip.x264.AAC-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Larry Hankin, Kevin Ezekiel Ogunleye, Kincsö Pethö, Zsolt Kormendy, Kata Domján, Jacob Channell",
+    "trailer": "https://www.youtube.com/watch?v=GQwlCxU1N8g",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-11-24",
+    "genre": "Mystery, Horror, Thriller",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/9mZpwHQ7Tx3yZ1qPWgmGjq5EsrC.jpg",
+      "https://image.tmdb.org/t/p/w500/sMnWjKPkMk1ymIU60jel21Ui6QO.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796130075542,
     "title": "All for Christmas (2026)",
     "category": "Hollywood, Romance, Comedy",
