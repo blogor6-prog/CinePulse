@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796128810810,
+    "time": "01/12/2026, 18:40:10",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Sun Never Sets (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796128779399,
     "time": "01/12/2026, 18:39:39",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Lycaon (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796027563743,
-    "time": "30/11/2026, 14:32:43",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Wrong One (2026)",
     "details": "Published"
   }
 ]
