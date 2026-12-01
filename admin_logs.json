@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796130218869,
+    "time": "01/12/2026, 19:03:38",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Unbearable Christmas (2026)",
+    "details": "Published (Saved at Top)"
+  },
+  {
     "id": 1796130143174,
     "time": "01/12/2026, 19:02:23",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Chapter 51 (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796040428723,
-    "time": "30/11/2026, 18:07:08",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "I Love Boosters (2026)",
     "details": "Published"
   }
 ]
