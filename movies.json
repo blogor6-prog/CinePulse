@@ -7223,5 +7223,41 @@
       "https://image.tmdb.org/t/p/w500/b1qh6qFv2vKcOFFeGcOYOtkYtxc.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796128978886,
+    "title": "Much About Love (2026)",
+    "category": "Hollywood, Romance, TV Movie",
+    "rating": "6.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/47VBOUhDQLiWrePlNPCCgk2kVYO.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Much.About.Love.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Ashley Williams, Niall Matter, Lindura, Johnathan Sousa, Jennifer Dale, Gabriel Burrafato",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-29",
+    "genre": "Romance, TV Movie",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/o0vKsO2YjuAvQN8ukzeviPfSjzS.jpg",
+      "https://image.tmdb.org/t/p/w500/vnHC9GycDNXbxOxRRpGWQHpox0R.jpg",
+      "https://image.tmdb.org/t/p/w500/xDVVAf8t5hkGIFrPQSBDUTflgeX.jpg",
+      "https://image.tmdb.org/t/p/w500/h620zmqxOHr7geKwzS6pSBuog97.jpg"
+    ],
+    "draft": false
   }
 ]
