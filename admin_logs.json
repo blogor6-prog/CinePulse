@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796129182191,
+    "time": "01/12/2026, 18:46:22",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Confinement (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796129153769,
     "time": "01/12/2026, 18:45:53",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Badland Rising (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796027998642,
-    "time": "30/11/2026, 14:39:58",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Stop! That! Train! (2026)",
     "details": "Published"
   }
 ]
