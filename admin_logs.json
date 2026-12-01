@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796102124041,
+    "time": "01/12/2026, 11:15:24",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Ghost and The Gun (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796098224719,
     "time": "01/12/2026, 10:10:24",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Finnegan's Foursome (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796027406666,
-    "time": "30/11/2026, 14:30:06",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Homage (2026)",
     "details": "Published"
   }
 ]
