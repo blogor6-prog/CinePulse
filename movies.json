@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796096122416,
+    "title": "Camp Rock 3 (2026)",
+    "category": "Hollywood, Music, Comedy, Drama, TV Movie",
+    "rating": "6.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/rS7byWK9cfPfdLeFNlRIaJxH9mN.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Camp.Rock.3.2026.1080p.DSNP.WEB-DL.DD%2B5.1.H.264-playWEB.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Liamani Segura, Malachi Barton, Lumi Pollack, Hudson Stone, Casey Trotter, Brooklynn Pitts",
+    "trailer": "https://www.youtube.com/watch?v=02-RDIZ5Rdw",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-13",
+    "genre": "Music, Comedy, Drama, TV Movie",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/vJb3fniB8E0JnSMr1tDyIsb6gPi.jpg",
+      "https://image.tmdb.org/t/p/w500/tpRYtzeEl1Vc7vYr5unWs7qBNMW.jpg",
+      "https://image.tmdb.org/t/p/w500/fosoUUjpi5pTCrGTtODAaMoCfZJ.jpg",
+      "https://image.tmdb.org/t/p/w500/jIU5tUicaKXKKOmziCdstBCiG1z.jpg",
+      "https://image.tmdb.org/t/p/w500/pMvt0WFYJCDj2I7YJGpndpNev4k.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796096087043,
     "title": "Dirty Games (2026)",
     "category": "Hollywood, Crime, Thriller",
