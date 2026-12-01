@@ -7462,5 +7462,42 @@
       "https://image.tmdb.org/t/p/w500/yQXU4rgJ5LVCzn16SeIg34T35lV.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129179625,
+    "title": "Confinement (2026)",
+    "category": "Hollywood, Thriller, Horror",
+    "rating": "5.9",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/i92X6pBSqZgHAvIX28p0AZJU8xz.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Confinement.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Nathalie Emmanuel, Eloise Lovell Anderson, Charlie Hiscock, Ben Cura, Tina Gray, Adam Woodward",
+    "trailer": "https://www.youtube.com/watch?v=pKD5M0JAH3w",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-01",
+    "genre": "Thriller, Horror",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/xQbHmeJdT95pSDMzP92CrvjceBh.jpg",
+      "https://image.tmdb.org/t/p/w500/t0l0KDwsNc5YHBbKihXBOvNBhoF.jpg",
+      "https://image.tmdb.org/t/p/w500/fWRLNpQDNWs7HeHLMkSXMqD9h95.jpg",
+      "https://image.tmdb.org/t/p/w500/uqfk6dz8SLPtgDqTPu1wMo9F7tU.jpg",
+      "https://image.tmdb.org/t/p/w500/ky9gbfqpuKUB4MAXT7CiwA8iYQK.jpg"
+    ],
+    "draft": false
   }
 ]
