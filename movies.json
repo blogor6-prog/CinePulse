@@ -7190,5 +7190,38 @@
       "https://image.tmdb.org/t/p/w500/ha1AuyjlS6O1o82FvilCvgYwWMM.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796128942251,
+    "title": "13 Souls (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "5.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/uIW4kicR0cxpMeRJqR104kbEgGW.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/13.Souls.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Sienna Belle, Tim Shelburne, Brielle Tucker, Bernard Applewhaite, Guenia Lemos, Sergio Myers II",
+    "trailer": "https://www.youtube.com/watch?v=Pqf2tNafFVQ",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-29",
+    "genre": "Horror",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/b1qh6qFv2vKcOFFeGcOYOtkYtxc.jpg"
+    ],
+    "draft": false
   }
 ]
