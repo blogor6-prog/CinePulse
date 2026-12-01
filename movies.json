@@ -7902,5 +7902,42 @@
       "https://image.tmdb.org/t/p/w500/nII8WPE2hBZIoe3llRf1Kt0u91h.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129564457,
+    "title": "Why Did I Get Married Again? (2026)",
+    "category": "Hollywood, Comedy, Romance, Drama",
+    "rating": "6.6",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/bryabj342aiJaPirbcxMdS6Tde6.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Why.Did.I.Get.Married.Again.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Tyler Perry, Taraji P. Henson, Jill Scott, Richard T. Jones, Tasha Smith, Michael Jai White",
+    "trailer": "https://www.youtube.com/watch?v=VylsOZBYxQA",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-08",
+    "genre": "Comedy, Romance, Drama",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/lJYniNRM2i9wXnfWVHOB4PxygFZ.jpg",
+      "https://image.tmdb.org/t/p/w500/3jbTQfPCu1ntQpy2VD8EV5CBcf8.jpg",
+      "https://image.tmdb.org/t/p/w500/lxkNZmkOb5q2NWcTRIvO65acSGi.jpg",
+      "https://image.tmdb.org/t/p/w500/w8XGRzcSMX0F6VCxu81JK7SV6Hb.jpg",
+      "https://image.tmdb.org/t/p/w500/kDhdAhcYAARP7Ia5Ngq8UstjJMg.jpg"
+    ],
+    "draft": false
   }
 ]
