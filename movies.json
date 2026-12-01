@@ -7361,5 +7361,36 @@
       "https://image.tmdb.org/t/p/w500/2NdSWUkqgeOMfuotkfX4pykuMWr.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129099723,
+    "title": "Cockroaches (2026)",
+    "category": "Hollywood, Comedy",
+    "rating": "4.0",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/rPS1XAsXyVFTSIk3031tKEGq7Y5.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Cockroaches.2026.NORDiC.1080p.WEB-DL.DDP2.0.H.264-LAWLESS.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Clive Ashborn, Anna Sophia Berglund, Joseph Buttler, Darin Cooper, Robert Pike Daniel, Stephen A.F. Day",
+    "trailer": "",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-31",
+    "genre": "Comedy",
+    "addedDate": "2026-12-01",
+    "screenshots": [],
+    "draft": false
   }
 ]
