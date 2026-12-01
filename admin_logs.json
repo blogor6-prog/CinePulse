@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796098224719,
+    "time": "01/12/2026, 10:10:24",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Shark Thrash (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796096776661,
     "time": "01/12/2026, 09:46:16",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Homage (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796026945046,
-    "time": "30/11/2026, 14:22:25",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Signal One (2026)",
     "details": "Published"
   }
 ]
