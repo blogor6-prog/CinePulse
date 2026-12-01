@@ -7536,5 +7536,42 @@
       "https://image.tmdb.org/t/p/w500/oecIml6MU4ZzshtVIs0i9Qsvngm.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129236167,
+    "title": "Onslaught (2026)",
+    "category": "Hollywood, Action, Horror, Thriller",
+    "rating": "5.8",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Onslaught.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Adria Arjona, Dan Stevens, Eric Wareheim, Reginald VelJohnson, Michael Biehn, Blake Kennedy",
+    "trailer": "https://www.youtube.com/watch?v=AMLCbpM1fRQ",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-02",
+    "genre": "Action, Horror, Thriller",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/pmPXXniQlb4EdYY0gVZO90rf54F.jpg",
+      "https://image.tmdb.org/t/p/w500/xQsXkPdk5RHY65EyjZZQW7qrScf.jpg",
+      "https://image.tmdb.org/t/p/w500/ewe8HWEMBpACziYjcDkNN7uUxa5.jpg",
+      "https://image.tmdb.org/t/p/w500/g5wfsAMLeA2FFyqlPtJPLptyrR6.jpg",
+      "https://image.tmdb.org/t/p/w500/v0PUPVPKt2mGtUW7eNcdcv5LHhW.jpg"
+    ],
+    "draft": false
   }
 ]
