@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796130005053,
+    "title": "The Hunchback, Soul of Paris (2026)",
+    "category": "Drama",
+    "rating": "6.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Foreign/2026/Quasimodo.Lame.De.Paris.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Vincent Cassel, Karim Leklou, Daphné Patakia, Benjamin Voisin, Noémie Lvovsky, Sébastien Pouderoux",
+    "trailer": "https://www.youtube.com/watch?v=eBfPTW1YaAQ",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "French",
+    "releaseDate": "2026-11-27",
+    "genre": "Drama",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "https://image.tmdb.org/t/p/w500/fILFJb7okqkNdzAataH4CxywwZX.jpg",
+      "https://image.tmdb.org/t/p/w500/dVhJEClwQnNp8ynGkxJbPR2hpJ4.jpg",
+      "https://image.tmdb.org/t/p/w500/de3ZYPwpcrHM1EErSoTNgtNr1R6.jpg",
+      "https://image.tmdb.org/t/p/w500/mqoQ4oJfEZ8X7pt3GnjmJGzD1zE.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796129924255,
     "title": "On the Last Day of Christmas (2026)",
     "category": "Hollywood, Horror, Comedy",
