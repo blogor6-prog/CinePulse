@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796096567799,
+    "time": "01/12/2026, 09:42:47",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Adored (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796096537894,
     "time": "01/12/2026, 09:42:17",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "The Voices of Our Mother (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796026848893,
-    "time": "30/11/2026, 14:20:48",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Madfabulous (2026)",
     "details": "Published"
   }
 ]
