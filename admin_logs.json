@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796128944495,
+    "time": "01/12/2026, 18:42:24",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "13 Souls (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796128912815,
     "time": "01/12/2026, 18:41:52",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Disclosure Day (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796027703621,
-    "time": "30/11/2026, 14:35:03",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Never Change! (2026)",
     "details": "Published"
   }
 ]
