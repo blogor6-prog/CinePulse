@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796128779399,
+    "time": "01/12/2026, 18:39:39",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Rise of the Footsoldier: Retribution (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796102124041,
     "time": "01/12/2026, 11:15:24",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Wrong One (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796027531182,
-    "time": "30/11/2026, 14:32:11",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Finnegan's Foursome (2026)",
     "details": "Published"
   }
 ]
