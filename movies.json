@@ -7573,5 +7573,42 @@
       "https://image.tmdb.org/t/p/w500/v0PUPVPKt2mGtUW7eNcdcv5LHhW.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129267051,
+    "title": "Mayday (2026)",
+    "category": "Hollywood, Action, Comedy",
+    "rating": "7.8",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/hVXjX1jLZ1ljFSNGXpjJfbTUOa7.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Mayday.2026.1080p.10bit.WEBRip.6CH.x265.HEVC-PSA.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Ryan Reynolds, Kenneth Branagh, Marcin Dorociński, Maria Bakalova, David Morse, Clark Johnson",
+    "trailer": "https://www.youtube.com/watch?v=om5Un9X720M",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Russian",
+    "releaseDate": "2026-09-03",
+    "genre": "Action, Comedy",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "https://image.tmdb.org/t/p/w500/4gyx49ibwQslyrwuUS1c58PJEEd.jpg",
+      "https://image.tmdb.org/t/p/w500/lsouhNVm05pazPBDhpqs0KXNbmz.jpg",
+      "https://image.tmdb.org/t/p/w500/iIn6exNbm1wtMJ1YNybXlSOTNoj.jpg",
+      "https://image.tmdb.org/t/p/w500/lXTuMnbO2wqi1RLuBK2bxASOFs6.jpg"
+    ],
+    "draft": false
   }
 ]
