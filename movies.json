@@ -1,5 +1,42 @@
 [
   {
+    "id": 1796130302803,
+    "title": "Madden (2026)",
+    "category": "Hollywood, Drama, History, Comedy",
+    "rating": "6.6",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Madden.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Nicolas Cage, Christian Bale, Kathryn Hahn, Sienna Miller, John Mulaney, Snoop Dogg",
+    "trailer": "https://www.youtube.com/watch?v=xzh7HzLXXpk",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-11-18",
+    "genre": "Drama, History, Comedy",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+      "https://image.tmdb.org/t/p/w500/peolEa2e0nWImNsZy9Omc72hnPI.jpg",
+      "https://image.tmdb.org/t/p/w500/iNKyRudHcd2oXV5eaWE0LbixkX3.jpg",
+      "https://image.tmdb.org/t/p/w500/6R2lH7Z1zOP8SZzw1vF8Xhshc2.jpg",
+      "https://image.tmdb.org/t/p/w500/iR8QWlvryYb8IJQdyx4lPWkLhE4.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796130273591,
     "title": "Guarding Stars (2026)",
     "category": "Hollywood, Romance, Comedy",
