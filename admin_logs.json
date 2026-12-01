@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796096483793,
+    "time": "01/12/2026, 09:41:23",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Union County (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796096453115,
     "time": "01/12/2026, 09:40:53",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Office Romance (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796026641227,
-    "time": "30/11/2026, 14:17:21",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Obsession (2026)",
     "details": "Published"
   }
 ]
