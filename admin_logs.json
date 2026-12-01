@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796096352554,
+    "time": "01/12/2026, 09:39:12",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "CinePatch Engine",
+    "target": "New Uploads Go Last",
+    "details": "Active"
+  },
+  {
     "id": 1796096124714,
     "time": "01/12/2026, 09:35:24",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Scary Movie (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796026255072,
-    "time": "30/11/2026, 14:10:55",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Masters of the Universe (2026)",
     "details": "Published"
   }
 ]
