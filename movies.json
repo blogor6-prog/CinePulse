@@ -7866,5 +7866,41 @@
       "https://image.tmdb.org/t/p/w500/kpY7XuivBbDEFOunYIlpsRml9ZS.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129535013,
+    "title": "The Militia (2026)",
+    "category": "Hollywood, Drama, Thriller",
+    "rating": "6.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/bBAeq5GAt6QKUL5eS0UalflLysH.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/The.Militia.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Sam Williamson, Michael Broderick, Luke Stratte-McClure, Chris Bylsma, Laurel Feierbach, Solomon Puckett",
+    "trailer": "https://www.youtube.com/watch?v=xH6J4dVgtPw",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-08",
+    "genre": "Drama, Thriller",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/twI5fNZrX4UnUVu8mAeO1P7VAUk.jpg",
+      "https://image.tmdb.org/t/p/w500/f20x3AcP7eqgdYpVYcMMTpatE9j.jpg",
+      "https://image.tmdb.org/t/p/w500/kutZWYGpUbzgY5KiQbi5H0eD6p8.jpg",
+      "https://image.tmdb.org/t/p/w500/nII8WPE2hBZIoe3llRf1Kt0u91h.jpg"
+    ],
+    "draft": false
   }
 ]
