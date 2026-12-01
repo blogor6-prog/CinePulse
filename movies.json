@@ -7425,5 +7425,42 @@
       "https://image.tmdb.org/t/p/w500/cldAkHgJGO4dqwIuKNVRrknvrVw.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129151116,
+    "title": "Fall 2: Deadpoint (2026)",
+    "category": "Hollywood, Thriller",
+    "rating": "7.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Fall.2.Deadpoint.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Harriet Slater, Arsema Thomas, Tom Brittney, Virginia Gardner, Sahajak Boonthanakit, Grace Caroline Currey",
+    "trailer": "https://www.youtube.com/watch?v=Krs0VDIjhmE",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English - Thai",
+    "releaseDate": "2026-09-01",
+    "genre": "Thriller",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/nGau0KBOaRILSK5MqFcuTfv7GMl.jpg",
+      "https://image.tmdb.org/t/p/w500/a5G1eG0Cqy7hoV22reB1vVqBfYA.jpg",
+      "https://image.tmdb.org/t/p/w500/ehLnWR6RYRwCm8GF2ji8IU11vyH.jpg",
+      "https://image.tmdb.org/t/p/w500/yBDxqDB29kpH9VojTytjGWBgmdJ.jpg",
+      "https://image.tmdb.org/t/p/w500/yQXU4rgJ5LVCzn16SeIg34T35lV.jpg"
+    ],
+    "draft": false
   }
 ]
