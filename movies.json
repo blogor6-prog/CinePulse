@@ -7647,5 +7647,42 @@
       "https://image.tmdb.org/t/p/w500/exH52wmAWCGYrpkA6HxW43vQZW6.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129319293,
+    "title": "Clash of the Thundermans (2026)",
+    "category": "Hollywood, TV Movie, Family, Action, Science Fiction",
+    "rating": "6.6",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/16oqRrWVzQm6qdGfBxvziZ2UiMT.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Clash.Of.The.Thundermans.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Kira Kosarin, Jack Griffo, Maya Le Clark, Rosa Blasi, Chris Tallman, Diego Velazquez",
+    "trailer": "https://www.youtube.com/watch?v=Tui9Jpmyb6Q",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-03",
+    "genre": "TV Movie, Family, Action, Science Fiction",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/hDwl0YMxwGhNe7u8wgHHk2Hyw3W.jpg",
+      "https://image.tmdb.org/t/p/w500/tBZMwg5oCJn8P0pStfuOMhhSQD3.jpg",
+      "https://image.tmdb.org/t/p/w500/6yT5O0g8ZXNOm9I5IXLZonZRBgx.jpg",
+      "https://image.tmdb.org/t/p/w500/5Yd1zwmAYYOOjDJI5eGQWIZ0xSA.jpg",
+      "https://image.tmdb.org/t/p/w500/6rF0WIAT5uS1FbJTbXkjw3dBnfQ.jpg"
+    ],
+    "draft": false
   }
 ]
