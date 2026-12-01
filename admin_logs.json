@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796096453115,
+    "time": "01/12/2026, 09:40:53",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Don't Say Good Luck (2026)",
+    "details": "Published"
+  },
+  {
     "id": 1796096352554,
     "time": "01/12/2026, 09:39:12",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Obsession (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796026467502,
-    "time": "30/11/2026, 14:14:27",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Scary Movie (2026)",
     "details": "Published"
   }
 ]
