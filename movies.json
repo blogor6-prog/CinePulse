@@ -7118,5 +7118,42 @@
       "https://image.tmdb.org/t/p/w500/t3fQNmjp8dSzXe7iYOTQ3hFuH9.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796128876070,
+    "title": "Just Play Dead (2026)",
+    "category": "Hollywood, Thriller, Crime",
+    "rating": "5.7",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/e0WaDBrrBAMcq2stAXCR7rXEsiw.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Just.Play.Dead.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Samuel L. Jackson, Eva Green, María Pedraza, Eoin Macken, Jason Fernández, Paulo Rivera",
+    "trailer": "https://www.youtube.com/watch?v=LfpPh2pW0Oo",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-28",
+    "genre": "Thriller, Crime",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/lBWfbmUj9Jw0EM1OYtDXr0B5FPW.jpg",
+      "https://image.tmdb.org/t/p/w500/tieojVpH6eW44JQOQEWnf8t4khG.jpg",
+      "https://image.tmdb.org/t/p/w500/saRN9BzrGDXAqVDFYMjdBVzKl5.jpg",
+      "https://image.tmdb.org/t/p/w500/djneFnauR3ZwUkKZooaVLnMwmRR.jpg",
+      "https://image.tmdb.org/t/p/w500/5YmJ8Kp9YShgBGfNSEids08JCwA.jpg"
+    ],
+    "draft": false
   }
 ]
