@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796130008363,
+    "time": "01/12/2026, 19:00:08",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "The Hunchback, Soul of Paris (2026)",
+    "details": "Published (Saved at Top)"
+  },
+  {
     "id": 1796129926678,
     "time": "01/12/2026, 18:58:46",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Beliath (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796040279528,
-    "time": "30/11/2026, 18:04:39",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Voicemails for Isabelle (2026)",
     "details": "Published"
   }
 ]
