@@ -1,5 +1,15 @@
 [
   {
+    "id": 1796095560703,
+    "name": "Hide English & Hollywood",
+    "enabled": true,
+    "targetSelector": "",
+    "css": "#englishSectionBlock { display: none !important; }",
+    "html": "",
+    "js": "",
+    "updatedAt": "01/12/2026, 09:26:00"
+  },
+  {
     "id": 1796042280511,
     "name": "Unlimited Pagination",
     "enabled": true,
