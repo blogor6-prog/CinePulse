@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796130305712,
+    "time": "01/12/2026, 19:05:05",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Madden (2026)",
+    "details": "Published (Saved at Top)"
+  },
+  {
     "id": 1796130275768,
     "time": "01/12/2026, 19:04:35",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Little Brother (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796040487419,
-    "time": "30/11/2026, 18:08:07",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Horrorcane (2026)",
     "details": "Published"
   }
 ]
