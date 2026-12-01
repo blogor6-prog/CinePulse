@@ -1,5 +1,39 @@
 [
   {
+    "id": 1796096056374,
+    "title": "Ever After (2026)",
+    "category": "Hollywood, Horror, Fantasy",
+    "rating": "4.2",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/yFbxKeNrOH2K4XnutCCq5cm318T.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2025/Ever.After.2025.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "Malcolm McDowell, Mark Sheppard, Bonnie Aarons, Michael Berryman, Kane Hodder, Rebecka Johnston",
+    "trailer": "https://www.youtube.com/watch?v=Yp4ZW6luyV4",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-08-13",
+    "genre": "Horror, Fantasy",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/zFT6pxNBYVQCMrmJpdx52VUliPJ.jpg",
+      "https://image.tmdb.org/t/p/w500/gOZdDfT7nE7Yfcpx6gDD64qffY2.jpg"
+    ],
+    "draft": false
+  },
+  {
     "id": 1796095685030,
     "title": "The End of Oak Street (2026)",
     "category": "Hollywood, Science Fiction, Mystery, Thriller",
