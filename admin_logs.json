@@ -1,5 +1,14 @@
 [
   {
+    "id": 1796128848682,
+    "time": "01/12/2026, 18:40:48",
+    "admin": "Main Admin",
+    "role": "Super Admin",
+    "action": "Add Movie",
+    "target": "Legend of the White Dragon (2026)",
+    "details": "Published (Saved at Last)"
+  },
+  {
     "id": 1796128810810,
     "time": "01/12/2026, 18:40:10",
     "admin": "Main Admin",
@@ -1338,15 +1347,6 @@
     "role": "Super Admin",
     "action": "Add Movie",
     "target": "Let's Love (2026)",
-    "details": "Published"
-  },
-  {
-    "id": 1796027600268,
-    "time": "30/11/2026, 14:33:20",
-    "admin": "Main Admin",
-    "role": "Super Admin",
-    "action": "Add Movie",
-    "target": "Lycaon (2026)",
     "details": "Published"
   }
 ]
