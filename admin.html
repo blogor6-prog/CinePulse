@@ -93,6 +93,14 @@
     .page-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
     .page-title { font-size: 21px; font-weight: 800; }
 
+    /* Status Bar */
+    .auto-bar {
+      background: var(--bg-card); border: 1px solid var(--border); border-left: 4px solid var(--purple);
+      border-radius: 10px; padding: 11px 14px; margin-bottom: 16px; display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 10px; font-size: 13px;
+    }
+    .auto-bar.last-on { border-left-color: var(--amber); background: rgba(245, 158, 11, 0.08); }
+
     /* Stats Grid */
     .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(155px, 1fr)); gap: 12px; margin-bottom: 18px; }
     .stat-card {
@@ -147,7 +155,7 @@
     .radar-item-poster { width: 72px; height: 105px; object-fit: cover; border-radius: 8px; background: #090a0f; flex-shrink: 0; }
     .radar-item-body { flex: 1; min-width: 220px; }
 
-    /* CinePatch Cards */
+    /* Patch Cards */
     .patch-card {
       background: rgba(255,255,255,0.025); border: 1px solid var(--border); border-radius: 12px; padding: 12px; margin-bottom: 10px;
     }
@@ -236,7 +244,7 @@
       <div class="login-logo">
         <div class="login-badge">🎬</div>
         <h1 class="brand-txt" style="font-size:24px;">CineVibeEN Pro Admin</h1>
-        <p style="font-size:12.5px; color:var(--muted);">Dark Dashboard · GitHub CMS · CinePatch Engine</p>
+        <p style="font-size:12.5px; color:var(--muted);">Dark Dashboard · CinePatch · AdminPatch Engine</p>
       </div>
       <div class="login-card">
         <div id="loginRadarNotice" style="display:none; background:rgba(245,158,11,0.16); border:1px solid #f59e0b; color:#fde68a; padding:9px 11px; border-radius:8px; font-size:12.5px; margin-bottom:12px; font-weight:700;"></div>
@@ -302,6 +310,9 @@
       <div class="menu-item" data-tab="cinePatch" onclick="switchTab('cinePatch')">
         <span>🧩 CinePatch Engine</span><span class="pill-count purple" id="sidePatchBadge">0</span>
       </div>
+      <div class="menu-item" data-tab="adminPatch" onclick="switchTab('adminPatch')">
+        <span>🛠️ AdminPatch Engine</span><span class="pill-count amber" id="sideAdminPatchBadge">0</span>
+      </div>
       <div class="menu-item" data-tab="ads" onclick="switchTab('ads')"><span>📢 বিজ্ঞাপন পরিচালনা</span></div>
       <div class="menu-item" data-tab="trash" onclick="switchTab('trash')">
         <span>🗑️ ট্র্যাশ (পুনরুদ্ধার)</span><span class="pill-count purple" id="sideTrashBadge">0</span>
@@ -311,6 +322,15 @@
     </aside>
 
     <main class="main">
+      <!-- UPLOAD POSITION MODE BAR -->
+      <div class="auto-bar" id="uploadModeBar">
+        <div>
+          <strong id="uploadModeLabel">📌 নতুন মুভি আপলোড অবস্থান: সবার ওপরে (স্বাভাবিক)</strong>
+          <span id="uploadModeSub" style="margin-left:8px; color:var(--muted); font-size:12px;">চালু করলে এখন থেকে যা আপলোড করবেন সব লাস্টে সেভ হবে; বন্ধ করলে সেগুলো লাস্টেই থাকবে, নতুনগুলো ওপরে যাবে।</span>
+        </div>
+        <button class="btn btn-sm btn-secondary" id="btnToggleUploadMode" onclick="toggleUploadToLastMode()">⬇️ লাস্টে আপলোড চালু করুন</button>
+      </div>
+
       <!-- DASHBOARD -->
       <section id="tabDashboard">
         <div class="page-header">
@@ -518,7 +538,7 @@
                 </div>
 
                 <div class="form-group">
-                  <label>🎬 সরাসরি Watch Online লিংক (MP4 / R2 / Drive / Embed)</label>
+                  <label>🎬 সরাসরি Watch Online লিংক (ঐচ্ছিক)</label>
                   <div style="display:flex; gap:6px;">
                     <input type="url" id="fWatchUrl" class="wp-input" placeholder="https://...">
                     <button type="button" class="btn btn-sm btn-secondary" onclick="testSingleInputUrl('fWatchUrl')">▶ Test</button>
@@ -644,15 +664,15 @@
         </div>
       </section>
 
-      <!-- CINEPATCH ENGINE -->
+      <!-- CINEPATCH ENGINE (FOR index.html) -->
       <section id="tabCinePatch" style="display:none;">
         <div class="page-header">
-          <h2 class="page-title">🧩 CinePatch Engine (সাইটে অটো কোড যোগ করুন)</h2>
+          <h2 class="page-title">🧩 CinePatch Engine (মূল সাইটে অটো কোড যোগ)</h2>
           <button class="btn btn-secondary" onclick="loadAllGitHubData()">🔄 রিফ্রেশ</button>
         </div>
         <div class="card">
           <div class="card-head">
-            <span>এখানে যেকোনো CSS, HTML বা JavaScript আপডেট কোড দিয়ে সেভ করলেই সেটি অটোমেটিক আপনার মূল সাইটে (`cinepatch.json`) যুক্ত হবে।</span>
+            <span>এখানে CSS, HTML বা JS কোড দিয়ে সেভ করলেই সেটি অটোমেটিক আপনার মূল ওয়েবসাইটে (`index.html`) কাজ করবে।</span>
           </div>
           <div class="card-body">
             <div class="two-col">
@@ -693,6 +713,58 @@
         <div class="card">
           <div class="card-head"><span>📦 যুক্ত করা সব CinePatch আপডেট (cinepatch.json)</span></div>
           <div class="card-body" id="patchesListBox"><p style="color:var(--muted);">এখনো কোনো আপডেট কোড যোগ করা হয়নি।</p></div>
+        </div>
+      </section>
+
+      <!-- ADMINPATCH ENGINE (FOR admin.html ITSELF) -->
+      <section id="tabAdminPatch" style="display:none;">
+        <div class="page-header">
+          <h2 class="page-title">🛠️ AdminPatch Engine (অ্যাডমিন প্যানেলে অটো ফিচার যোগ)</h2>
+          <button class="btn btn-secondary" onclick="loadAllGitHubData()">🔄 রিফ্রেশ</button>
+        </div>
+        <div class="card" style="border-color:rgba(245,158,11,0.45);">
+          <div class="card-head" style="background:rgba(245,158,11,0.1); color:#fde68a;">
+            <span>এখানে কোড দিয়ে সেভ করলে `admin.html`-এ হাত না দিয়েই সাথে সাথে এই অ্যাডমিন প্যানেলে নতুন বাটন, ট্যাব, ডিজাইন বা ফিচার যোগ হয়ে যাবে (`adminpatch.json`)।</span>
+          </div>
+          <div class="card-body">
+            <div class="two-col">
+              <div class="form-group">
+                <label>অ্যাডমিন আপডেটের নাম *</label>
+                <input type="text" id="adminPatchName" class="wp-input" placeholder="যেমন: নতুন বাটন / কাস্টম ফিচার">
+              </div>
+              <div class="form-group">
+                <label>স্ট্যাটাস ও HTML টার্গেট (ঐচ্ছিক)</label>
+                <div style="display:flex; gap:6px;">
+                  <select id="adminPatchEnabled" class="wp-select" style="width:140px;">
+                    <option value="true">✅ চালু (ON)</option>
+                    <option value="false">⛔ বন্ধ (OFF)</option>
+                  </select>
+                  <input type="text" id="adminPatchTarget" class="wp-input" placeholder="Target CSS selector (ফাঁকা রাখলে body)">
+                </div>
+              </div>
+            </div>
+            <div class="form-group">
+              <label>🎨 CSS কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchCss" class="wp-textarea" placeholder="যেমন: .topbar { border-bottom-color: #f59e0b; }"></textarea>
+            </div>
+            <div class="form-group">
+              <label>🧱 HTML কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchHtml" class="wp-textarea" placeholder="যেমন: <button class='btn'>নতুন বাটন</button>"></textarea>
+            </div>
+            <div class="form-group">
+              <label>⚡ JavaScript কোড (ঐচ্ছিক)</label>
+              <textarea id="adminPatchJs" class="wp-textarea" placeholder="যেমন: console.log('AdminPatch Active!');"></textarea>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn btn-amber" id="btnSaveAdminPatch" onclick="saveAdminPatch()">💾 AdminPatch সেভ ও অ্যাডমিনে যোগ করুন</button>
+              <button class="btn btn-secondary" onclick="resetAdminPatchEditor()">🧹 ফর্ম খালি করুন</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span>📦 যুক্ত করা সব AdminPatch আপডেট (adminpatch.json)</span></div>
+          <div class="card-body" id="adminPatchesListBox"><p style="color:var(--muted);">এখনো কোনো অ্যাডমিন প্যাচ যোগ করা হয়নি।</p></div>
         </div>
       </section>
 
@@ -873,19 +945,53 @@
     };
 
     let currentAdmin = JSON.parse(localStorage.getItem("cinevibeen_current_admin") || "null") || { name: "Main Admin", role: "Super Admin" };
+    let uploadToLastMode = localStorage.getItem("cinevibeen_upload_to_last") === "1";
 
     let defaultBranch = "main";
-    let shaMap = { movies: null, trash: null, logs: null, ads: null, admins: null, patches: null };
-    let allMovies = [], trashMovies = [], activityLogs = [], adsConfig = { ...DEFAULT_ADS_CFG }, teamAdmins = [], cinePatches = [];
+    let shaMap = { movies: null, trash: null, logs: null, ads: null, admins: null, patches: null, adminPatches: null };
+    let allMovies = [], trashMovies = [], activityLogs = [], adsConfig = { ...DEFAULT_ADS_CFG }, teamAdmins = [], cinePatches = [], adminPatches = [];
     let radarQueue = JSON.parse(localStorage.getItem("cinevibeen_radar_queue") || "[]");
     let liveReports = [], liveStats = { activeUsers: 0, totalDownloads: 0, todayDownloads: 0, topMovies: [] };
     let todayMoviesList = [];
 
-    let currentFilter = "All", editingIndex = null, editingRadarIndex = null, editingPatchIndex = null, selectedCategories = [], episodeCounter = 0;
+    let currentFilter = "All", editingIndex = null, editingRadarIndex = null, editingPatchIndex = null, editingAdminPatchIndex = null, selectedCategories = [], episodeCounter = 0;
     let selectedRowIndices = new Set();
+    let executedAdminPatchJsSigs = new Set();
     let liveRefreshId = null, justCapturedRadarFromUrl = false;
 
     document.getElementById("catSelectDropdown").innerHTML = ALL_WORLD_CATEGORIES.map(c => `<option value="${escapeHtml(c)}">${escapeHtml(c)}</option>`).join("");
+
+    // Upload To Last Mode Functions
+    function updateUploadModeUI() {
+      const bar = document.getElementById("uploadModeBar");
+      const lbl = document.getElementById("uploadModeLabel");
+      const sub = document.getElementById("uploadModeSub");
+      const btn = document.getElementById("btnToggleUploadMode");
+      if (!bar || !lbl || !btn) return;
+      if (uploadToLastMode) {
+        bar.classList.add("last-on");
+        lbl.innerText = "⬇️ নতুন মুভি আপলোড অবস্থান: সবার লাস্টে যাচ্ছে (চালু)";
+        sub.innerText = "এখন যা আপলোড করবেন তা সবার শেষে স্থায়ীভাবে সেভ হবে। বন্ধ করলে এগুলো লাস্টেই থাকবে, নতুনগুলো ওপরে যাবে।";
+        btn.className = "btn btn-sm btn-amber";
+        btn.innerText = "⏸️ বন্ধ করুন (আগের মতো ওপরে)";
+      } else {
+        bar.classList.remove("last-on");
+        lbl.innerText = "📌 নতুন মুভি আপলোড অবস্থান: সবার ওপরে (আগের মতো)";
+        sub.innerText = "চালু করলে এখন থেকে যা আপলোড করবেন সব লাস্টে সেভ হবে; বন্ধ করলে সেগুলো লাস্টেই থাকবে।";
+        btn.className = "btn btn-sm btn-secondary";
+        btn.innerText = "⬇️ লাস্টে আপলোড চালু করুন";
+      }
+    }
+
+    function toggleUploadToLastMode() {
+      uploadToLastMode = !uploadToLastMode;
+      localStorage.setItem("cinevibeen_upload_to_last", uploadToLastMode ? "1" : "0");
+      updateUploadModeUI();
+      showToast(uploadToLastMode
+        ? "⬇️ চালু হয়েছে! এখন থেকে নতুন আপলোড করা মুভিগুলো সবার লাস্টে সেভ হবে।"
+        : "📌 বন্ধ হয়েছে! এখন থেকে নতুন আপলোডগুলো আগের মতো সবার ওপরে যাবে (আগের লাস্টেরগুলো লাস্টেই থাকবে)।"
+      );
+    }
 
     function formatLanguageHyphen(raw) {
       if (!raw) return "";
@@ -1164,13 +1270,14 @@
 
     async function loadAllGitHubData(silent = false) {
       if (!silent) showToast("🔄 ডাটা লোড হচ্ছে...");
-      const [m, t, l, a, adm, p] = await Promise.all([
+      const [m, t, l, a, adm, p, ap] = await Promise.all([
         ghGetJson("movies.json", []),
         ghGetJson("trash.json", []),
         ghGetJson("admin_logs.json", []),
         ghGetJson("ads.json", DEFAULT_ADS_CFG),
         ghGetJson("admins.json", []),
-        ghGetJson("cinepatch.json", [])
+        ghGetJson("cinepatch.json", []),
+        ghGetJson("adminpatch.json", [])
       ]);
       allMovies = Array.isArray(m.data) ? m.data : []; shaMap.movies = m.sha;
       trashMovies = Array.isArray(t.data) ? t.data : []; shaMap.trash = t.sha;
@@ -1178,8 +1285,10 @@
       adsConfig = { ...DEFAULT_ADS_CFG, ...(a.data || {}) }; shaMap.ads = a.sha;
       teamAdmins = Array.isArray(adm.data) ? adm.data : []; shaMap.admins = adm.sha;
       cinePatches = Array.isArray(p.data) ? p.data : []; shaMap.patches = p.sha;
+      adminPatches = Array.isArray(ap.data) ? ap.data : []; shaMap.adminPatches = ap.sha;
 
       renderAllViews();
+      applyAdminPatches();
       if (!silent) showToast("✅ সব ডাটা আপডেট হয়েছে!");
     }
 
@@ -1212,10 +1321,12 @@
     }
 
     function renderAllViews() {
+      updateUploadModeUI();
       renderDashboardStats();
       renderRadarQueue();
       renderMoviesTable();
       renderCinePatchesList();
+      renderAdminPatchesList();
       renderTrash();
       renderLogs();
       renderAdsForm();
@@ -1223,11 +1334,11 @@
     }
 
     function switchTab(tab, filterCat = null) {
-      ["tabDashboard","tabRadarQueue","tabAllMovies","tabEditor","tabReports","tabCinePatch","tabAds","tabTrash","tabLogs","tabSettings"].forEach(id => {
+      ["tabDashboard","tabRadarQueue","tabAllMovies","tabEditor","tabReports","tabCinePatch","tabAdminPatch","tabAds","tabTrash","tabLogs","tabSettings"].forEach(id => {
         document.getElementById(id).style.display = "none";
       });
-      const map = { dashboard:"tabDashboard", radarQueue:"tabRadarQueue", allMovies:"tabAllMovies", addMovie:"tabEditor", reports:"tabReports", cinePatch:"tabCinePatch", ads:"tabAds", trash:"tabTrash", logs:"tabLogs", settings:"tabSettings" };
-      document.getElementById(map[tab]).style.display = "block";
+      const map = { dashboard:"tabDashboard", radarQueue:"tabRadarQueue", allMovies:"tabAllMovies", addMovie:"tabEditor", reports:"tabReports", cinePatch:"tabCinePatch", adminPatch:"tabAdminPatch", ads:"tabAds", trash:"tabTrash", logs:"tabLogs", settings:"tabSettings" };
+      if (map[tab]) document.getElementById(map[tab]).style.display = "block";
 
       document.querySelectorAll(".menu-item").forEach(el => el.classList.remove("active"));
       const mKey = filterCat === "Pinned" ? "pinnedOnly" : (filterCat === "Series" ? "seriesOnly" : (filterCat === "Drafts" ? "draftsOnly" : tab));
@@ -1341,7 +1452,7 @@
       });
     }
 
-    // CinePatch Engine
+    // CinePatch Engine (index.html)
     function resetPatchEditor() {
       editingPatchIndex = null;
       document.getElementById("patchName").value = "";
@@ -1439,6 +1550,156 @@
               <button class="btn btn-sm btn-secondary" onclick="toggleCinePatchStatus(${idx})">${p.enabled !== false ? '⏸️ বন্ধ' : '▶️ চালু'}</button>
               <button class="btn btn-sm" onclick="editCinePatch(${idx})">✏️ এডিট</button>
               <button class="btn btn-sm btn-danger" onclick="deleteCinePatch(${idx})">🗑️</button>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    // AdminPatch Engine (admin.html self-patching system)
+    function applyAdminPatches() {
+      document.querySelectorAll("style[data-adminpatch]").forEach(el => el.remove());
+      document.querySelectorAll("[data-adminpatch-html]").forEach(el => el.remove());
+
+      adminPatches.forEach(p => {
+        if (!p || p.enabled === false) return;
+        try {
+          if (p.css && p.css.trim()) {
+            const st = document.createElement("style");
+            st.setAttribute("data-adminpatch", p.id || "");
+            st.textContent = p.css;
+            document.head.appendChild(st);
+          }
+
+          if (p.html && p.html.trim()) {
+            const sel = p.targetSelector ? p.targetSelector.trim() : "";
+            const target = sel ? document.querySelector(sel) : document.body;
+            if (target) {
+              const wrap = document.createElement("div");
+              wrap.setAttribute("data-adminpatch-html", p.id || "");
+              wrap.innerHTML = p.html;
+              target.appendChild(wrap);
+            }
+          }
+
+          if (p.js && p.js.trim()) {
+            const sig = `${p.id || ""}_${p.updatedAt || ""}`;
+            if (!executedAdminPatchJsSigs.has(sig)) {
+              executedAdminPatchJsSigs.add(sig);
+              const sc = document.createElement("script");
+              sc.setAttribute("data-adminpatch-js", p.id || "");
+              sc.textContent = p.js;
+              document.body.appendChild(sc);
+            }
+          }
+        } catch (err) {
+          console.error("AdminPatch Error (" + (p.name || "") + "):", err);
+        }
+      });
+    }
+
+    function resetAdminPatchEditor() {
+      editingAdminPatchIndex = null;
+      document.getElementById("adminPatchName").value = "";
+      document.getElementById("adminPatchEnabled").value = "true";
+      document.getElementById("adminPatchTarget").value = "";
+      document.getElementById("adminPatchCss").value = "";
+      document.getElementById("adminPatchHtml").value = "";
+      document.getElementById("adminPatchJs").value = "";
+      document.getElementById("btnSaveAdminPatch").innerText = "💾 AdminPatch সেভ ও অ্যাডমিনে যোগ করুন";
+    }
+
+    function editAdminPatch(idx) {
+      const p = adminPatches[idx]; if (!p) return;
+      editingAdminPatchIndex = idx;
+      document.getElementById("adminPatchName").value = p.name || "";
+      document.getElementById("adminPatchEnabled").value = p.enabled !== false ? "true" : "false";
+      document.getElementById("adminPatchTarget").value = p.targetSelector || "";
+      document.getElementById("adminPatchCss").value = p.css || "";
+      document.getElementById("adminPatchHtml").value = p.html || "";
+      document.getElementById("adminPatchJs").value = p.js || "";
+      document.getElementById("btnSaveAdminPatch").innerText = "💾 আপডেট সেভ করুন";
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    async function saveAdminPatch() {
+      const name = document.getElementById("adminPatchName").value.trim();
+      if (!name) return showToast("অ্যাডমিন আপডেটের নাম দিন!", true);
+      const css = document.getElementById("adminPatchCss").value.trim();
+      const html = document.getElementById("adminPatchHtml").value.trim();
+      const js = document.getElementById("adminPatchJs").value.trim();
+      if (!css && !html && !js) return showToast("CSS, HTML বা JS অন্তত একটি কোড দিন!", true);
+
+      const patchObj = {
+        id: editingAdminPatchIndex !== null ? adminPatches[editingAdminPatchIndex].id : Date.now(),
+        name,
+        enabled: document.getElementById("adminPatchEnabled").value === "true",
+        targetSelector: document.getElementById("adminPatchTarget").value.trim(),
+        css, html, js,
+        updatedAt: new Date().toLocaleString()
+      };
+
+      const updated = [...adminPatches];
+      if (editingAdminPatchIndex !== null) updated[editingAdminPatchIndex] = patchObj;
+      else updated.unshift(patchObj);
+
+      const btn = document.getElementById("btnSaveAdminPatch"); btn.disabled = true; btn.innerText = "⏳ সেভ হচ্ছে...";
+      try {
+        await ghPutJson("adminpatch.json", updated, "adminPatches", `AdminPatch: ${name}`);
+        adminPatches = updated;
+        await addActivityLog("AdminPatch Engine", name, patchObj.enabled ? "Active" : "Disabled");
+        resetAdminPatchEditor();
+        renderAllViews();
+        applyAdminPatches();
+        showToast("✅ AdminPatch সেভ হয়েছে ও সাথে সাথে অ্যাডমিনে যোগ হয়ে গেছে!");
+      } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
+      btn.disabled = false; btn.innerText = "💾 AdminPatch সেভ ও অ্যাডমিনে যোগ করুন";
+    }
+
+    async function toggleAdminPatchStatus(idx) {
+      const updated = [...adminPatches];
+      const willEnable = updated[idx].enabled === false;
+      updated[idx] = { ...updated[idx], enabled: willEnable, updatedAt: new Date().toLocaleString() };
+      await ghPutJson("adminpatch.json", updated, "adminPatches", `Toggle AdminPatch: ${updated[idx].name}`);
+      adminPatches = updated;
+      renderAllViews();
+      applyAdminPatches();
+      showToast(willEnable ? "✅ চালু করা হয়েছে!" : "⛔ বন্ধ করা হয়েছে (সম্পূর্ণ রিসেটের জন্য পেজ রিলোড করুন)।");
+    }
+
+    async function deleteAdminPatch(idx) {
+      const name = adminPatches[idx]?.name || "";
+      const updated = adminPatches.filter((_, i) => i !== idx);
+      await ghPutJson("adminpatch.json", updated, "adminPatches", `Delete AdminPatch: ${name}`);
+      adminPatches = updated;
+      await addActivityLog("Delete AdminPatch", name);
+      renderAllViews();
+      applyAdminPatches();
+      showToast("🗑️ AdminPatch মুছে ফেলা হয়েছে।");
+    }
+
+    function renderAdminPatchesList() {
+      const box = document.getElementById("adminPatchesListBox");
+      if (!box) return;
+      if (!adminPatches.length) {
+        box.innerHTML = "<p style='color:var(--muted);'>এখনো কোনো অ্যাডমিন প্যাচ যোগ করা হয়নি।</p>";
+        return;
+      }
+      box.innerHTML = adminPatches.map((p, idx) => `
+        <div class="patch-card ${p.enabled === false ? 'disabled' : ''}">
+          <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px;">
+            <div>
+              <strong>🛠️ ${escapeHtml(p.name)}</strong>
+              <span class="badge ${p.enabled !== false ? 'badge-ok' : 'badge-draft'}" style="margin-left:6px;">${p.enabled !== false ? '✅ Active' : '⛔ OFF'}</span>
+              ${p.css ? '<span class="badge badge-purple" style="margin-left:4px;">CSS</span>' : ''}
+              ${p.html ? '<span class="badge badge-warn" style="margin-left:4px;">HTML</span>' : ''}
+              ${p.js ? '<span class="badge" style="margin-left:4px;">JS</span>' : ''}
+              <div style="font-size:11.5px; color:var(--muted); margin-top:3px;">আপডেট: ${escapeHtml(p.updatedAt || "")}</div>
+            </div>
+            <div style="display:flex; gap:6px; flex-wrap:wrap;">
+              <button class="btn btn-sm btn-secondary" onclick="toggleAdminPatchStatus(${idx})">${p.enabled !== false ? '⏸️ বন্ধ' : '▶️ চালু'}</button>
+              <button class="btn btn-sm" onclick="editAdminPatch(${idx})">✏️ এডিট</button>
+              <button class="btn btn-sm btn-danger" onclick="deleteAdminPatch(${idx})">🗑️</button>
             </div>
           </div>
         </div>
@@ -1556,15 +1817,15 @@
         screenshots: [], draft: !!asDraft
       };
 
-      const updated = [movieObj, ...allMovies];
+      const updated = uploadToLastMode ? [...allMovies, movieObj] : [movieObj, ...allMovies];
       try {
         await ghPutJson("movies.json", updated, "movies", `Radar ${asDraft ? "Draft" : "Publish"}: ${item.title}`);
         allMovies = updated;
         radarQueue.splice(idx, 1);
         saveRadarQueueStorage();
-        await addActivityLog(asDraft ? "Radar -> Draft" : "Radar -> Publish", item.title);
+        await addActivityLog(asDraft ? "Radar -> Draft" : "Radar -> Publish", item.title, uploadToLastMode ? "Saved at Last" : "Saved at Top");
         renderAllViews();
-        showToast(asDraft ? `📝 "${item.title}" ড্রাফট হিসেবে সেভ হয়েছে!` : `🚀 "${item.title}" সরাসরি পাবলিশ হয়েছে!`);
+        showToast(asDraft ? `📝 "${item.title}" ড্রাফট হিসেবে সেভ হয়েছে!` : `🚀 "${item.title}" পাবলিশ হয়েছে${uploadToLastMode ? " (সবার লাস্টে)" : ""}!`);
       } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
     }
 
@@ -1591,13 +1852,13 @@
         addedDate: getTodayIso(),
         screenshots: [], draft: false
       }));
-      const updated = [...added, ...allMovies];
+      const updated = uploadToLastMode ? [...allMovies, ...added] : [...added, ...allMovies];
       try {
         await ghPutJson("movies.json", updated, "movies", `Publish ${added.length} radar movies`);
         allMovies = updated;
         radarQueue = [];
         saveRadarQueueStorage();
-        await addActivityLog("Radar Bulk Publish", `${added.length}টি মুভি`);
+        await addActivityLog("Radar Bulk Publish", `${added.length}টি মুভি`, uploadToLastMode ? "Saved at Last" : "Saved at Top");
         renderAllViews();
         showToast(`🚀 ${added.length}টি মুভি পাবলিশ হয়েছে!`);
       } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
@@ -1622,6 +1883,7 @@
       const pinned = allMovies.filter(m => !!m.pinned);
       const series = allMovies.filter(m => (m.category || "").toLowerCase().includes("series"));
       const activePatches = cinePatches.filter(p => p.enabled !== false).length;
+      const activeAdminPatches = adminPatches.filter(p => p.enabled !== false).length;
 
       document.getElementById("statTotalMovies").innerText = allMovies.length;
       document.getElementById("statPinned").innerText = pinned.length;
@@ -1635,6 +1897,7 @@
       setPill("sideReportBadge", liveReports.length);
       setPill("sideRadarBadge", radarQueue.length);
       setPill("sidePatchBadge", activePatches);
+      setPill("sideAdminPatchBadge", activeAdminPatches);
 
       const topBtn = document.getElementById("topbarRadarBtn");
       const dashBtn = document.getElementById("dashRadarQuickBtn");
@@ -1727,7 +1990,7 @@
       const hint = document.getElementById("gasStatusHint");
       const apiUrl = (apiCfg.gasUrl || DEFAULT_LIVE_API).trim();
       if (!apiUrl) {
-        if (hint) hint.innerText = "সেটিংসে Live API URL যুক্ত নেই";
+        if (hint) hint.innerText = "সেটিংসে Live API দিলে লাইভ দেখাবে";
         return;
       }
       try {
@@ -1881,7 +2144,7 @@
       if (rows.length === 0) { tbody.innerHTML = `<tr><td colspan="7" style="text-align:center; padding:25px; color:var(--muted);">কোনো মুভি পাওয়া যায়নি!</td></tr>`; return; }
 
       tbody.innerHTML = rows.map(({ m, idx }) => {
-        const status = m.draft ? `<span class="badge badge-draft">📝 Draft</span>` : (m.watchUrl ? `<span class="badge badge-ok">✔ Live</span>` : `<span class="badge badge-warn">No Watch</span>`);
+        const status = m.draft ? `<span class="badge badge-draft">📝 Draft</span>` : (m.watchUrl ? `<span class="badge badge-ok">✔ Live</span>` : `<span class="badge badge-ok">✔ Published</span>`);
         return `
           <tr>
             <td><input type="checkbox" ${selectedRowIndices.has(idx) ? "checked" : ""} onchange="toggleRowSelect(${idx}, this.checked)"></td>
@@ -2191,7 +2454,12 @@
       const isEdit = editingIndex !== null;
       const shouldPostTg = document.getElementById("chkAutoPostTelegram").checked && !movieObj.draft;
       const updated = [...allMovies];
-      if (isEdit) updated[editingIndex] = movieObj; else updated.unshift(movieObj);
+      if (isEdit) {
+        updated[editingIndex] = movieObj;
+      } else {
+        if (uploadToLastMode) updated.push(movieObj);
+        else updated.unshift(movieObj);
+      }
 
       const btn = document.getElementById("btnSaveMovie"); btn.disabled = true; btn.innerText = "⏳ সেভ হচ্ছে...";
       try {
@@ -2202,9 +2470,10 @@
           editingRadarIndex = null;
           localStorage.setItem("cinevibeen_radar_queue", JSON.stringify(radarQueue));
         }
-        await addActivityLog(isEdit ? "Edit Movie" : "Add Movie", title, movieObj.draft ? "Saved as Draft" : "Published");
+        const posText = !isEdit ? (uploadToLastMode ? " (Saved at Last)" : " (Saved at Top)") : "";
+        await addActivityLog(isEdit ? "Edit Movie" : "Add Movie", title, (movieObj.draft ? "Saved as Draft" : "Published") + posText);
         renderAllViews();
-        showToast("✅ সফলভাবে সেভ হয়েছে!");
+        showToast(!isEdit && uploadToLastMode ? "✅ মুভি সবার লাস্টে সফলভাবে সেভ হয়েছে!" : "✅ সফলভাবে সেভ হয়েছে!");
         if (shouldPostTg) await postMovieObjToTelegram(movieObj);
         switchTab("allMovies", "All");
       } catch (e) { showToast("সেভ ব্যর্থ: " + e.message, true); }
@@ -2346,7 +2615,7 @@
     }
 
     function downloadFullBackup() {
-      const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), movies: allMovies, trash: trashMovies, ads: adsConfig, patches: cinePatches, logs: activityLogs }, null, 2)], { type: "application/json" });
+      const blob = new Blob([JSON.stringify({ exportedAt: new Date().toISOString(), movies: allMovies, trash: trashMovies, ads: adsConfig, patches: cinePatches, adminPatches: adminPatches, logs: activityLogs }, null, 2)], { type: "application/json" });
       const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `cinevibeen-backup-${getTodayIso()}.json`; a.click();
       showToast("⬇️ ব্যাকআপ ডাউনলোড হয়েছে!");
     }
@@ -2364,7 +2633,7 @@
       e.target.value = "";
     }
 
-    // Google Sheet Import (2nd code exact column mapping)
+    // Google Sheet Import
     async function importFromGoogleSheet() {
       const btn = document.getElementById("btnImportSheet"); btn.disabled = true; btn.innerText = "⏳ ইমপোর্ট হচ্ছে...";
       try {
@@ -2428,9 +2697,10 @@
             draft: false
           });
         }
-        const merged = [...newOnes.reverse(), ...allMovies];
+        const orderedNew = newOnes.reverse();
+        const merged = uploadToLastMode ? [...allMovies, ...orderedNew] : [...orderedNew, ...allMovies];
         await ghPutJson("movies.json", merged, "movies", "Import Google Sheet");
-        allMovies = merged; await addActivityLog("Google Sheet Import", `${newOnes.length}টি নতুন মুভি`);
+        allMovies = merged; await addActivityLog("Google Sheet Import", `${newOnes.length}টি নতুন মুভি`, uploadToLastMode ? "Saved at Last" : "Saved at Top");
         renderAllViews(); showToast(`✅ ${newOnes.length}টি নতুন মুভি যুক্ত হয়েছে!`);
       } catch (e) { showToast("ইমপোর্ট ব্যর্থ: " + e.message, true); }
       btn.disabled = false; btn.innerText = "📥 Google Sheet ইমপোর্ট";
