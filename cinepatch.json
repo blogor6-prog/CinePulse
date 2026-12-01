@@ -2,7 +2,7 @@
   {
     "id": 1796096350928,
     "name": "New Uploads Go Last",
-    "enabled": true,
+    "enabled": false,
     "targetSelector": "",
     "css": "",
     "html": "",
