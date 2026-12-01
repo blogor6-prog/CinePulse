@@ -7721,5 +7721,39 @@
       "https://image.tmdb.org/t/p/w500/8Zk4n3aEKor7q9e1j6xu1Awc6Zu.jpg"
     ],
     "draft": false
+  },
+  {
+    "id": 1796129375066,
+    "title": "Resident Dead (2026)",
+    "category": "Hollywood, Horror",
+    "rating": "5.4",
+    "sortOrder": null,
+    "trendingOrder": null,
+    "pinned": false,
+    "trending": false,
+    "image": "https://image.tmdb.org/t/p/w500/qKhMVWwFikSUzOpkhOl35GBLkGH.jpg",
+    "ad1": "",
+    "ad2": "",
+    "links": [
+      {
+        "link": "https://content.elaach.com/Movies/Hollywood/2026/Resident.Dead.2026.1080p.WEBRip.x264.AAC5.1-%5BYTS.GG%20-%20YTS.BZ%5D.mp4",
+        "label": "4K (2160p)"
+      }
+    ],
+    "badge": "WEB-DL",
+    "episodes": "",
+    "cast": "John Wells, Isabel Ramirez, Thandiwe McMillan, Hamid-Reza Benjamin Thompson, Jarod Brock, Sai Piña",
+    "trailer": "https://www.youtube.com/watch?v=M1vupS1Tzfg",
+    "bgVideo": "",
+    "watchUrl": "",
+    "language": "English",
+    "releaseDate": "2026-09-04",
+    "genre": "Horror",
+    "addedDate": "2026-12-01",
+    "screenshots": [
+      "https://image.tmdb.org/t/p/w500/yKx5gYrYgakKZuUWAsuFDStBroy.jpg",
+      "https://image.tmdb.org/t/p/w500/jWaSezmTaSToNYR7sKO6onLqHVV.jpg"
+    ],
+    "draft": false
   }
 ]
